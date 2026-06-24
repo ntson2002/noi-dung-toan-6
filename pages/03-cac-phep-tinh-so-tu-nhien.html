@@ -1,0 +1,2369 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no">
+    <!-- For Facebook -->
+    <meta property="fb:pages" content="686327261782234" />
+
+    <title>Các phép tính trong tập hợp số tự nhiên toán 6</title><meta name="description" content="Theo dõi bài học để biết cách thực hiện các phép tính trong tập hợp số tự nhiên và hướng dẫn giải bài tập toán 6 chi tiết."/><meta name="keywords" content="Các phép tính trong tập hợp số tự nhiên"/><meta name="robots" content="index, follow"/><meta property="og:title" content="article"/><meta property="og:title" content="Các phép tính trong tập hợp số tự nhiên toán 6"/><meta property="og:image" content="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/00d3_cac-phep-tinh-trong-tap-hop-so-tu-nhien.png"/><link rel="canonical" href="https://vuihoc.vn/tin/thcs-cac-phep-tinh-trong-tap-hop-so-tu-nhien-toan-6-4339.html" />
+    <link href="https://fonts.googleapis.com/css?family=Baloo|Open+Sans:400,700|Quicksand:400,500,700&subset=vietnamese" rel="stylesheet">
+<!--    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.4.2/css/all.css--><?//= vietedu::getAssetVersion()?><!--" integrity="sha384-/rXc/GQVaYpyDdyxK+ecHPVYJSN9bmVFBvjA/9eOB+pb3F2w2N6fc5qB9Ew5yIns" crossorigin="anonymous">-->
+    <link rel="stylesheet" href="https://static-xx.vuihoc.vn/theme/vuihoc/libs/fontawesome/css/all.min.css?v=11.58">
+
+        <link rel="stylesheet" type="text/css" href="https://static-xx.vuihoc.vn/build/vuihoc.min.css?v=11.58">
+        <!--<script src="https://www.gstatic.com/firebasejs/6.0.2/firebase.js"></script>-->
+
+    <!-- The core Firebase JS SDK is always required and must be listed first -->
+    <script src="https://www.gstatic.com/firebasejs/8.4.2/firebase-app.js"></script>
+
+    <!-- Add Firebase products that you want to use -->
+    <script src="https://www.gstatic.com/firebasejs/8.4.2/firebase-auth.js"></script>
+    <script type="text/javascript" src="https://xcdn-cf.vuihoc.vn/pixel/2022-01-18/06-56-07/vhpixel.min.js"></script>
+    <script>
+        // Initialize Firebase
+        firebase.initializeApp({
+  "apiKey": "AIzaSyAbyfn_OM4AG38UNrajTuHmyoSVtOei6mc",
+  "authDomain": "vuihoc-c7923.firebaseapp.com",
+  "databaseURL": "https://vuihoc-c7923.firebaseio.com",
+  "projectId": "vuihoc-c7923",
+  "storageBucket": "vuihoc-c7923.appspot.com",
+  "messagingSenderId": "769604073140",
+  "appId": "1:769604073140:web:6469cc05ff0008f4e689e1",
+  "measurementId": "G-4BW81DWTX0"
+});
+    </script>
+                
+    <script type="text/javascript">AppCfg = {"url":{"scheme":"https:\/\/","path":"\/","site":"\/","self":"\/sites\/","root":"\/","page":"\/sites\/pages\/\/","link":"\/sites\/pages\/\/.html","uri":"https:\/\/vuihoc.vn","absoluteRoot":"https:\/\/vuihoc.vn"},"user":null,"userProfile":false,"site":{"id":2,"name":"VUIHOC.VN","address":"Hoang Minh Giam","type":2,"image_url":"\/assets\/global\/img\/logo\/vuihoc-logo.png","config":{"first_color":"#024f91","second_color":"#002240"},"code":"vuihoc_beta","vnedu_site_id":null},"serv":"https:\/\/vuihoc.vn","ver":1782210705,"isLocal":0,"donvi":[]}</script></head>
+
+<body class="site-vuihoc_beta">
+                    
+    <nav id="navbar_vue">
+        <div class="nav__top">
+            <div class="container">
+                <div class="top__left">
+                                            <a @click="setGradeByCurrentCap(1)" class="grades active" href="/tieu-hoc">Tiểu học</a>
+                                            <a @click="setGradeByCurrentCap(2)" class="grades " href="/thcs">THCS</a>
+                                            <a @click="setGradeByCurrentCap(3)" class="grades " href="/thpt?vip=false">THPT</a>
+                                     
+                                    </div>
+                <div class="top__right">
+                    <a href="tel:0987810990" id="header__hotline">
+                        <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="20" height="20" transform="translate(0.66626)" fill="white" fill-opacity="0.01"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.87467 12.4587L8.33301 14.0003C8.00801 14.3253 7.49134 14.3253 7.15801 14.0087C7.11218 13.9628 7.06635 13.9191 7.02052 13.8753C6.97468 13.8316 6.92884 13.7878 6.88301 13.742C6.02467 12.8753 5.24967 11.967 4.55801 11.017C3.87467 10.067 3.32467 9.11699 2.92467 8.17533C2.53301 7.22533 2.33301 6.31699 2.33301 5.45033C2.33301 4.88366 2.43301 4.34199 2.63301 3.84199C2.83301 3.33366 3.14967 2.86699 3.59134 2.45033C4.12467 1.92533 4.70801 1.66699 5.32467 1.66699C5.55801 1.66699 5.79134 1.71699 5.99967 1.81699C6.21634 1.91699 6.40801 2.06699 6.55801 2.28366L8.49134 5.00866C8.64134 5.21699 8.74967 5.40866 8.82467 5.59199C8.89967 5.76699 8.94134 5.94199 8.94134 6.10033C8.94134 6.30033 8.88301 6.50033 8.76634 6.69199C8.65801 6.88366 8.49967 7.08366 8.29967 7.28366L7.66634 7.94199C7.57467 8.03366 7.53301 8.14199 7.53301 8.27533C7.53301 8.34199 7.54134 8.40033 7.55801 8.46699C7.56947 8.49756 7.58094 8.52463 7.5916 8.5498L7.5916 8.54981C7.60419 8.57952 7.61565 8.60659 7.62467 8.63366C7.77467 8.90866 8.03301 9.26699 8.39967 9.70033C8.77467 10.1337 9.17467 10.5753 9.60801 11.017C9.64968 11.0587 9.69343 11.1003 9.73718 11.142C9.78093 11.1837 9.82468 11.2253 9.86634 11.267C10.1997 11.592 10.208 12.1253 9.87467 12.4587ZM17.7163 8.31699C17.7163 8.66699 17.9997 8.95866 18.358 8.95866C18.708 8.95866 18.9997 8.66699 18.9997 8.31699C18.9997 4.65032 16.0163 1.66699 12.3497 1.66699C11.9997 1.66699 11.7163 1.96699 11.7163 2.31699C11.7163 2.66699 11.9997 2.95866 12.358 2.95866C15.308 2.95866 17.7163 5.35866 17.7163 8.31699ZM14.708 8.31707C14.708 8.66707 14.9913 8.95874 15.3497 8.95874C15.708 8.95874 15.9997 8.66707 15.9997 8.30874C15.9997 7.62541 15.5413 6.68374 14.8247 5.92541C14.058 5.11707 13.183 4.66707 12.3497 4.66707C11.9997 4.66707 11.708 4.95874 11.708 5.30874C11.708 5.65874 11.9913 5.95041 12.3497 5.95041C12.8163 5.95041 13.3747 6.26707 13.883 6.80874C14.3997 7.36707 14.708 8.00874 14.708 8.31707ZM18.8497 15.9837C18.933 15.7504 18.9747 15.5087 18.9747 15.2754C18.9747 15.042 18.9247 14.8337 18.8413 14.6254C18.7497 14.417 18.5997 14.242 18.383 14.092L15.6247 12.1337C15.4163 11.992 15.2247 11.8837 15.0413 11.8087C14.858 11.7337 14.6913 11.7004 14.533 11.7004C14.3247 11.7004 14.133 11.7587 13.9413 11.8754C13.7497 11.9754 13.5497 12.1337 13.3413 12.342L12.708 12.967C12.6163 13.0587 12.508 13.1087 12.3663 13.1087C12.2913 13.1087 12.2247 13.1004 12.158 13.0754C12.1312 13.0639 12.1062 13.0524 12.083 13.0418C12.0555 13.0292 12.0305 13.0177 12.008 13.0087C11.833 12.917 11.6247 12.7837 11.3913 12.6087L8.66632 15.3337C8.97465 15.592 9.29965 15.8337 9.62465 16.0754C10.5747 16.767 11.533 17.317 12.4913 17.7254C13.4497 18.1337 14.358 18.3337 15.208 18.3337C15.783 18.3337 16.3163 18.2254 16.808 18.0254C16.8122 18.0254 16.8163 18.0233 16.8205 18.0212C16.8247 18.0191 16.8288 18.017 16.833 18.017C17.3413 17.8087 17.7913 17.4837 18.1997 17.0337C18.4413 16.767 18.6247 16.4837 18.7663 16.1837C18.7997 16.117 18.8247 16.0504 18.8497 15.9837Z" fill="white"/>
+                        </svg>
+                        0987810990
+                    </a>
+                                            <div class="is__guest">
+                            <img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/avatar.png" alt="ảnh đại diện của người dùng">
+                            <a id="btnLogin" title="Đăng nhập" href="#" data-toggle="modal"
+                                data-target="#modal-login">
+                                    <span>Đăng nhập</span>
+                            </a>
+                            <a id="btnSignup" @click="LogEvent('signup','Onboarding')" title="Đăng ký" href="#" data-toggle="modal"
+                                data-target="#modalSignup">
+                                    <span>Đăng ký</span>
+                                </a>
+                        </div>
+                                                        </div>
+            </div>
+        </div>
+        <div class="nav__bottom">
+            <div class="container container--desktop">
+                <div class="top__left">
+                                                <a class="logo__system" :href="redirectByGrade(1)" >
+                                <img alt="Vuihoc.vn" class=""
+                                     src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2022/02/18/7d72_logo-vuihoc-bitu-normal.png"/>
+                            </a>
+                                        <!-- PAS 12 => DUO 12 false -->
+                                        
+                    <!-- PAS 12 => DUO 12 -->
+                                        <a @click="redirectCap(1)" :class="addClassActive()">
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.87207 2.00024H15.8721C19.8721 2.00024 20.8721 3.00024 20.8721 7.00024V12.5002C20.8721 13.0502 20.4221 13.5002 19.8721 13.5002H6.72207C5.63207 13.5002 4.63207 13.9102 3.87207 14.5802V7.00024C3.87207 3.00024 4.87207 2.00024 8.87207 2.00024ZM8.37207 10.7502H13.3721C13.7821 10.7502 14.1221 10.4102 14.1221 10.0002C14.1221 9.59024 13.7821 9.25024 13.3721 9.25024H8.37207C7.96207 9.25024 7.62207 9.59024 7.62207 10.0002C7.62207 10.4102 7.96207 10.7502 8.37207 10.7502ZM8.37207 7.25024H16.3721C16.7821 7.25024 17.1221 6.91024 17.1221 6.50024C17.1221 6.09024 16.7821 5.75024 16.3721 5.75024H8.37207C7.96207 5.75024 7.62207 6.09024 7.62207 6.50024C7.62207 6.91024 7.96207 7.25024 8.37207 7.25024ZM20.8721 18.5002V16.0002C20.8721 15.4502 20.4221 15.0002 19.8721 15.0002H6.72207C5.15207 15.0002 3.87207 16.2802 3.87207 17.8502V18.5002C3.87207 20.4302 5.44207 22.0002 7.37207 22.0002H17.3721C19.3021 22.0002 20.8721 20.4302 20.8721 18.5002Z" fill="#FFF"/>
+                        </svg>
+                        Tự ôn luyện
+                    </a>
+                    <!-- <php if ($currentCap == 1 && !\vietedu::isGuest() && \vietedu::getUserId() != $userIdBitu) : ?>
+                    <a href="https://giasu.vuihoc.vn" target="_blank">
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path opacity="0.4" d="M18.7521 12.8403V17.7703C18.7521 19.0403 17.7621 20.4003 16.5721 20.8003L13.3821 21.8603C12.8221 22.0503 11.9121 22.0503 11.3621 21.8603L8.17207 20.8003C6.97207 20.4003 5.99207 19.0403 5.99207 17.7703L6.00207 12.8403L10.4221 15.7203C11.5021 16.4303 13.2821 16.4303 14.3621 15.7203L18.7521 12.8403Z" fill="#FFB384"/>
+                            <path d="M20.3521 6.4603L14.3621 2.5303C13.2821 1.8203 11.5021 1.8203 10.4221 2.5303L4.40206 6.4603C2.47206 7.7103 2.47206 10.5403 4.40206 11.8003L6.00206 12.8403L10.4221 15.7203C11.5021 16.4303 13.2821 16.4303 14.3621 15.7203L18.7521 12.8403L20.1221 11.9403V15.0003C20.1221 15.4103 20.4621 15.7503 20.8721 15.7503C21.2821 15.7503 21.6221 15.4103 21.6221 15.0003V10.0803C22.0221 8.7903 21.6121 7.2903 20.3521 6.4603Z" fill="#FFB384"/>
+                        </svg>
+                        Lớp học gia sư
+                    </a>
+                    <php endif ?> -->
+                                        <a href="/tin" class="">
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16.5621 2.00049H8.18207C4.54207 2.00049 2.37207 4.17049 2.37207 7.81049V16.1805C2.37207 19.8305 4.54207 22.0005 8.18207 22.0005H16.5521C20.1921 22.0005 22.3621 19.8305 22.3621 16.1905V7.81049C22.3721 4.17049 20.2021 2.00049 16.5621 2.00049ZM11.3221 17.5105C11.0321 17.8005 10.4821 18.0805 10.0821 18.1405L7.62207 18.4905C7.53207 18.5005 7.44207 18.5105 7.35207 18.5105C6.94207 18.5105 6.56207 18.3705 6.29207 18.1005C5.96207 17.7705 5.82207 17.2905 5.90207 16.7605L6.25207 14.3005C6.31207 13.8905 6.58207 13.3505 6.88207 13.0605L11.3421 8.60049C11.4221 8.81049 11.5021 9.02049 11.6121 9.26049C11.7121 9.47049 11.8221 9.69049 11.9421 9.89049C12.0421 10.0605 12.1521 10.2205 12.2421 10.3405C12.3521 10.5105 12.4821 10.6705 12.5621 10.7605C12.6121 10.8305 12.6521 10.8805 12.6721 10.9005C12.9221 11.2005 13.2121 11.4805 13.4621 11.6905C13.5321 11.7605 13.5721 11.8005 13.5921 11.8105C13.7421 11.9305 13.8921 12.0505 14.0221 12.1405C14.1821 12.2605 14.3421 12.3705 14.5121 12.4605C14.7121 12.5805 14.9321 12.6905 15.1521 12.8005C15.3821 12.9005 15.5921 12.9905 15.8021 13.0605L11.3221 17.5105ZM17.7421 11.0905L16.8221 12.0205C16.7621 12.0805 16.6821 12.1105 16.6021 12.1105C16.5721 12.1105 16.5321 12.1105 16.5121 12.1005C14.4821 11.5205 12.8621 9.90049 12.2821 7.87049C12.2521 7.76049 12.2821 7.64049 12.3621 7.57049L13.2921 6.64049C14.8121 5.12049 16.2621 5.15049 17.7521 6.64049C18.5121 7.40049 18.8821 8.13049 18.8821 8.89049C18.8721 9.61049 18.5021 10.3305 17.7421 11.0905Z" fill="#FFF"/>
+                        </svg>
+                        Góc học tập
+                    </a>
+                    <a href="/hoi-dap" class="">
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M23.1221 4.00049C23.1221 5.51927 21.8909 6.75049 20.3721 6.75049C18.8533 6.75049 17.6221 5.51927 17.6221 4.00049C17.6221 2.48171 18.8533 1.25049 20.3721 1.25049C21.8909 1.25049 23.1221 2.48171 23.1221 4.00049ZM16.2221 4.96049C16.5621 6.53049 17.8421 7.81049 19.4121 8.15049C20.0221 8.28049 20.6121 8.28049 21.1721 8.18049C21.7921 8.06049 22.3721 8.52049 22.3721 9.15049V13.9605C22.3721 16.7205 20.1421 18.9505 17.3821 18.9505H15.8721C15.5521 18.9505 15.2621 19.1005 15.0721 19.3505L13.5721 21.3405C12.9121 22.2205 11.8321 22.2205 11.1721 21.3405L9.67207 19.3505C9.51207 19.1305 9.15207 18.9505 8.87207 18.9505H7.37207C4.61207 18.9505 2.37207 16.7105 2.37207 13.9505V7.00049C2.37207 4.24049 4.61207 2.00049 7.37207 2.00049H15.2221C15.8621 2.00049 16.3221 2.58049 16.1921 3.20049C16.0821 3.76049 16.0921 4.35049 16.2221 4.96049ZM7.37207 11.0005C7.37207 11.5505 7.81207 12.0005 8.37207 12.0005C8.93207 12.0005 9.37207 11.5505 9.37207 11.0005C9.37207 10.4505 8.92207 10.0005 8.37207 10.0005C7.81207 10.0005 7.37207 10.4505 7.37207 11.0005ZM11.3721 11.0005C11.3721 11.5505 11.8121 12.0005 12.3721 12.0005C12.9321 12.0005 13.3721 11.5505 13.3721 11.0005C13.3721 10.4505 12.9221 10.0005 12.3721 10.0005C11.8121 10.0005 11.3721 10.4505 11.3721 11.0005ZM15.3721 11.0005C15.3721 11.5505 15.8121 12.0005 16.3721 12.0005C16.9321 12.0005 17.3721 11.5505 17.3721 11.0005C17.3721 10.4505 16.9221 10.0005 16.3721 10.0005C15.8121 10.0005 15.3721 10.4505 15.3721 11.0005Z" fill="#FFF"/>
+                        </svg>
+                        Hỏi đáp
+                    </a>
+                    <!-- Tạm thời ẩn entry point feedback -->
+                    <a href="/feedback" class="">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M17 18C19.7614 18 22 15.7614 22 13L22 7C22 4.23858 19.7614 2 17 2H11C8.23858 2 6 4.23858 6 7L6 17C6 17.5523 6.44771 18 7 18H17ZM11 6C10.4477 6 10 6.44772 10 7C10 7.55228 10.4477 8 11 8H17C17.5523 8 18 7.55228 18 7C18 6.44772 17.5523 6 17 6H11ZM11 10C10.4477 10 10 10.4477 10 11C10 11.5523 10.4477 12 11 12H15C15.5523 12 16 11.5523 16 11C16 10.4477 15.5523 10 15 10H11Z" fill="white"/>
+                        <path d="M4 7C4 6.44772 3.55228 6 3 6C2.44772 6 2 6.44772 2 7V17C2 19.7614 4.23858 22 7 22H17C17.5523 22 18 21.5523 18 21C18 20.4477 17.5523 20 17 20H7C5.34315 20 4 18.6569 4 17V7Z" fill="white"/>
+                        </svg>
+                        GÓC FEEDBACK
+                    </a>
+
+                    <a href="/so-lien-lac?name=bao-cao" @click="trackingEvent('parrent_connect_click')" class="so-lien-lac-menu-item ">
+                        <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6.50293 10.9883C6.81593 11.118 7.1119 11.2807 7.38672 11.4717C7.32818 11.6926 7.29688 11.925 7.29688 12.1641C7.29701 12.9557 7.63943 13.6693 8.18359 14.1641C7.02503 14.8058 6.23846 16.0405 6.23828 17.4561V17.9297H0V15.3398C0 13.3798 1.20474 11.6954 2.91211 10.9883C3.42243 11.3416 4.04071 11.5498 4.70703 11.5498C5.37358 11.5498 5.99252 11.3418 6.50293 10.9883ZM10 14.8672C11.4281 14.8672 12.5898 16.029 12.5898 17.457V17.9297H7.41016V17.457C7.41018 16.029 8.57195 14.8672 10 14.8672ZM13.5225 10.9766C14.0355 11.3361 14.6594 11.5478 15.332 11.5479C15.9921 11.5479 16.6057 11.3444 17.1133 10.9971C18.8074 11.7103 20 13.3876 20 15.3379V17.9277H13.7617V17.4551C13.7617 16.0393 12.9751 14.8039 11.8164 14.1621C12.3607 13.6673 12.7031 12.9539 12.7031 12.1621C12.7031 11.9232 12.6717 11.6914 12.6133 11.4707C12.8956 11.2745 13.2 11.108 13.5225 10.9766ZM10 10.6328C10.8457 10.6328 11.5312 11.3184 11.5312 12.1641C11.5312 13.0098 10.8457 13.6953 10 13.6953C9.15431 13.6953 8.46875 13.0098 8.46875 12.1641C8.4688 11.3184 9.15434 10.6329 10 10.6328ZM4.70508 6.39844C5.80407 6.39854 6.69531 7.28966 6.69531 8.38867C6.69521 9.4876 5.804 10.3788 4.70508 10.3789C3.60607 10.3789 2.71494 9.48766 2.71484 8.38867C2.71484 7.2896 3.606 6.39844 4.70508 6.39844ZM15.334 6.39844C16.4312 6.39854 17.3242 7.2914 17.3242 8.38867C17.3241 9.48585 16.4312 10.3788 15.334 10.3789C14.2367 10.3789 13.3439 9.48592 13.3438 8.38867C13.3438 7.29138 14.2367 6.39844 15.334 6.39844ZM11.793 0C13.1104 0.000238079 14.1786 1.06827 14.1787 2.38574C14.1787 3.7008 13.0604 5.24603 9.99707 7.16406C6.93404 5.24616 5.81641 3.70074 5.81641 2.38574C5.81648 1.06817 6.88457 7.00902e-05 8.20215 0C8.91808 0 9.55973 0.316065 9.99707 0.81543C10.4344 0.315994 11.077 0 11.793 0Z" fill="white"/>
+                        </svg>
+                        SỔ LIÊN LẠC
+                        <span class="header-new-tag" aria-label="New">
+                            <span class="new-wave-text"><span class="wave-char">N</span><span class="wave-char">e</span><span class="wave-char">w</span></span>
+                        </span>
+                    </a>
+                </div>
+                <div class="top__right">
+                                    </div>
+            </div>
+            <div class="container container--mobile">
+                                                <a class="logo__system" :href="redirectByGrade(1)">
+                                <img alt="Vuihoc.vn" class=""
+                                     src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2022/02/18/7d72_logo-vuihoc-bitu-normal.png"/>
+                            </a>
+                                  
+                    <span @click="showChoiceGrade()" class="grade__curriculum grade__curriculum--moblie">
+                                                <span id="curriculum__current"></span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.4002 6.14728C12.1935 6.14728 11.7002 5.29394 12.3002 4.24728C12.6468 3.64061 12.4402 2.86728 11.8335 2.52061L10.6802 1.86061C10.1535 1.54728 9.4735 1.73394 9.16016 2.26061L9.08683 2.38728C8.48683 3.43394 7.50016 3.43394 6.8935 2.38728L6.82016 2.26061C6.52016 1.73394 5.84016 1.54728 5.3135 1.86061L4.16016 2.52061C3.5535 2.86728 3.34683 3.64728 3.6935 4.25394C4.30016 5.29394 3.80683 6.14728 2.60016 6.14728C1.90683 6.14728 1.3335 6.71394 1.3335 7.41394V8.58728C1.3335 9.28061 1.90016 9.85394 2.60016 9.85394C3.80683 9.85394 4.30016 10.7073 3.6935 11.7539C3.34683 12.3606 3.5535 13.1339 4.16016 13.4806L5.3135 14.1406C5.84016 14.4539 6.52016 14.2673 6.8335 13.7406L6.90683 13.6139C7.50683 12.5673 8.4935 12.5673 9.10016 13.6139L9.1735 13.7406C9.48683 14.2673 10.1668 14.4539 10.6935 14.1406L11.8468 13.4806C12.4535 13.1339 12.6602 12.3539 12.3135 11.7539C11.7068 10.7073 12.2002 9.85394 13.4068 9.85394C14.1002 9.85394 14.6735 9.28728 14.6735 8.58728V7.41394C14.6668 6.72061 14.1002 6.14728 13.4002 6.14728ZM8.00016 10.1673C6.80683 10.1673 5.8335 9.19394 5.8335 8.00061C5.8335 6.80728 6.80683 5.83394 8.00016 5.83394C9.1935 5.83394 10.1668 6.80728 10.1668 8.00061C10.1668 9.19394 9.1935 10.1673 8.00016 10.1673Z" fill="white"/>
+                        </svg>
+                    </span>
+               
+                    <i class="fas fa-bars" @click="showMenu = !showMenu" v-if="!showMenu"></i> 
+                    <i class="fas fa-times" @click="showMenu = !showMenu" v-else></i>
+                    <div class="menu--moblie" :class="showMenu ? 'show' :''">
+                                            <a href="/duo/thcs">
+                            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18.3721 2.00049H6.37207C4.71207 2.00049 3.37207 3.33049 3.37207 4.97049V15.8805C3.37207 17.5205 4.71207 18.8505 6.37207 18.8505H7.13207C7.93207 18.8505 8.69207 19.1605 9.25207 19.7205L10.9621 21.4105C11.7421 22.1805 13.0121 22.1805 13.7921 21.4105L15.5021 19.7205C16.0621 19.1605 16.8321 18.8505 17.6221 18.8505H18.3721C20.0321 18.8505 21.3721 17.5205 21.3721 15.8805V4.97049C21.3721 3.33049 20.0321 2.00049 18.3721 2.00049ZM12.3721 5.75049C13.6621 5.75049 14.7021 6.79049 14.7021 8.08049C14.7021 9.37049 13.6621 10.4105 12.3721 10.4105C11.0821 10.4105 10.0421 9.36049 10.0421 8.08049C10.0421 6.79049 11.0821 5.75049 12.3721 5.75049ZM15.0521 15.0605H9.69207C8.88207 15.0605 8.41207 14.1605 8.86207 13.4905C9.54207 12.4805 10.8621 11.8005 12.3721 11.8005C13.8821 11.8005 15.2021 12.4805 15.8821 13.4905C16.3321 14.1605 15.8521 15.0605 15.0521 15.0605Z" fill="#FFB384"/>
+                            </svg>
+                            học nhóm
+                        </a>
+                        <!-- <php if($currentCap == 1 && !\vietedu::isGuest() && \vietedu::getUserId() != $userIdBitu) : ?>
+                        <a href="https://giasu.vuihoc.vn" target="_blank">
+                            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path opacity="0.4" d="M18.7521 12.8403V17.7703C18.7521 19.0403 17.7621 20.4003 16.5721 20.8003L13.3821 21.8603C12.8221 22.0503 11.9121 22.0503 11.3621 21.8603L8.17207 20.8003C6.97207 20.4003 5.99207 19.0403 5.99207 17.7703L6.00207 12.8403L10.4221 15.7203C11.5021 16.4303 13.2821 16.4303 14.3621 15.7203L18.7521 12.8403Z" fill="#FFB384"/>
+                                <path d="M20.3521 6.4603L14.3621 2.5303C13.2821 1.8203 11.5021 1.8203 10.4221 2.5303L4.40206 6.4603C2.47206 7.7103 2.47206 10.5403 4.40206 11.8003L6.00206 12.8403L10.4221 15.7203C11.5021 16.4303 13.2821 16.4303 14.3621 15.7203L18.7521 12.8403L20.1221 11.9403V15.0003C20.1221 15.4103 20.4621 15.7503 20.8721 15.7503C21.2821 15.7503 21.6221 15.4103 21.6221 15.0003V10.0803C22.0221 8.7903 21.6121 7.2903 20.3521 6.4603Z" fill="#FFB384"/>
+                            </svg>
+                            Lớp học gia sư
+                        </a>
+                        <php endif; ?> -->
+
+                        <a href="/tin">
+                            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16.5621 2.00049H8.18207C4.54207 2.00049 2.37207 4.17049 2.37207 7.81049V16.1805C2.37207 19.8305 4.54207 22.0005 8.18207 22.0005H16.5521C20.1921 22.0005 22.3621 19.8305 22.3621 16.1905V7.81049C22.3721 4.17049 20.2021 2.00049 16.5621 2.00049ZM11.3221 17.5105C11.0321 17.8005 10.4821 18.0805 10.0821 18.1405L7.62207 18.4905C7.53207 18.5005 7.44207 18.5105 7.35207 18.5105C6.94207 18.5105 6.56207 18.3705 6.29207 18.1005C5.96207 17.7705 5.82207 17.2905 5.90207 16.7605L6.25207 14.3005C6.31207 13.8905 6.58207 13.3505 6.88207 13.0605L11.3421 8.60049C11.4221 8.81049 11.5021 9.02049 11.6121 9.26049C11.7121 9.47049 11.8221 9.69049 11.9421 9.89049C12.0421 10.0605 12.1521 10.2205 12.2421 10.3405C12.3521 10.5105 12.4821 10.6705 12.5621 10.7605C12.6121 10.8305 12.6521 10.8805 12.6721 10.9005C12.9221 11.2005 13.2121 11.4805 13.4621 11.6905C13.5321 11.7605 13.5721 11.8005 13.5921 11.8105C13.7421 11.9305 13.8921 12.0505 14.0221 12.1405C14.1821 12.2605 14.3421 12.3705 14.5121 12.4605C14.7121 12.5805 14.9321 12.6905 15.1521 12.8005C15.3821 12.9005 15.5921 12.9905 15.8021 13.0605L11.3221 17.5105ZM17.7421 11.0905L16.8221 12.0205C16.7621 12.0805 16.6821 12.1105 16.6021 12.1105C16.5721 12.1105 16.5321 12.1105 16.5121 12.1005C14.4821 11.5205 12.8621 9.90049 12.2821 7.87049C12.2521 7.76049 12.2821 7.64049 12.3621 7.57049L13.2921 6.64049C14.8121 5.12049 16.2621 5.15049 17.7521 6.64049C18.5121 7.40049 18.8821 8.13049 18.8821 8.89049C18.8721 9.61049 18.5021 10.3305 17.7421 11.0905Z" fill="#FFB384"/>
+                            </svg>
+                            Góc học tập
+                        </a>
+                                                <a href="/hoi-dap" >
+                            <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M23.1221 4.00049C23.1221 5.51927 21.8909 6.75049 20.3721 6.75049C18.8533 6.75049 17.6221 5.51927 17.6221 4.00049C17.6221 2.48171 18.8533 1.25049 20.3721 1.25049C21.8909 1.25049 23.1221 2.48171 23.1221 4.00049ZM16.2221 4.96049C16.5621 6.53049 17.8421 7.81049 19.4121 8.15049C20.0221 8.28049 20.6121 8.28049 21.1721 8.18049C21.7921 8.06049 22.3721 8.52049 22.3721 9.15049V13.9605C22.3721 16.7205 20.1421 18.9505 17.3821 18.9505H15.8721C15.5521 18.9505 15.2621 19.1005 15.0721 19.3505L13.5721 21.3405C12.9121 22.2205 11.8321 22.2205 11.1721 21.3405L9.67207 19.3505C9.51207 19.1305 9.15207 18.9505 8.87207 18.9505H7.37207C4.61207 18.9505 2.37207 16.7105 2.37207 13.9505V7.00049C2.37207 4.24049 4.61207 2.00049 7.37207 2.00049H15.2221C15.8621 2.00049 16.3221 2.58049 16.1921 3.20049C16.0821 3.76049 16.0921 4.35049 16.2221 4.96049ZM7.37207 11.0005C7.37207 11.5505 7.81207 12.0005 8.37207 12.0005C8.93207 12.0005 9.37207 11.5505 9.37207 11.0005C9.37207 10.4505 8.92207 10.0005 8.37207 10.0005C7.81207 10.0005 7.37207 10.4505 7.37207 11.0005ZM11.3721 11.0005C11.3721 11.5505 11.8121 12.0005 12.3721 12.0005C12.9321 12.0005 13.3721 11.5505 13.3721 11.0005C13.3721 10.4505 12.9221 10.0005 12.3721 10.0005C11.8121 10.0005 11.3721 10.4505 11.3721 11.0005ZM15.3721 11.0005C15.3721 11.5505 15.8121 12.0005 16.3721 12.0005C16.9321 12.0005 17.3721 11.5505 17.3721 11.0005C17.3721 10.4505 16.9221 10.0005 16.3721 10.0005C15.8121 10.0005 15.3721 10.4505 15.3721 11.0005Z" fill="#FFB384"/>
+                            </svg>
+                            Hỏi đáp
+                        </a>
+                        <a href="/feedback">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M17 18C19.7614 18 22 15.7614 22 13L22 7C22 4.23858 19.7614 2 17 2H11C8.23858 2 6 4.23858 6 7L6 17C6 17.5523 6.44771 18 7 18H17ZM11 6C10.4477 6 10 6.44772 10 7C10 7.55228 10.4477 8 11 8H17C17.5523 8 18 7.55228 18 7C18 6.44772 17.5523 6 17 6H11ZM11 10C10.4477 10 10 10.4477 10 11C10 11.5523 10.4477 12 11 12H15C15.5523 12 16 11.5523 16 11C16 10.4477 15.5523 10 15 10H11Z" fill="white"/>
+                            <path d="M4 7C4 6.44772 3.55228 6 3 6C2.44772 6 2 6.44772 2 7V17C2 19.7614 4.23858 22 7 22H17C17.5523 22 18 21.5523 18 21C18 20.4477 17.5523 20 17 20H7C5.34315 20 4 18.6569 4 17V7Z" fill="white"/>
+                            </svg>
+                            Góc FEEDBACK
+                        </a>
+
+                        <a href="/so-lien-lac?name=bao-cao" @click="trackingEvent('parrent_connect_click')" class="so-lien-lac-menu-item">
+                            <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.50293 10.9883C6.81593 11.118 7.1119 11.2807 7.38672 11.4717C7.32818 11.6926 7.29688 11.925 7.29688 12.1641C7.29701 12.9557 7.63943 13.6693 8.18359 14.1641C7.02503 14.8058 6.23846 16.0405 6.23828 17.4561V17.9297H0V15.3398C0 13.3798 1.20474 11.6954 2.91211 10.9883C3.42243 11.3416 4.04071 11.5498 4.70703 11.5498C5.37358 11.5498 5.99252 11.3418 6.50293 10.9883ZM10 14.8672C11.4281 14.8672 12.5898 16.029 12.5898 17.457V17.9297H7.41016V17.457C7.41018 16.029 8.57195 14.8672 10 14.8672ZM13.5225 10.9766C14.0355 11.3361 14.6594 11.5478 15.332 11.5479C15.9921 11.5479 16.6057 11.3444 17.1133 10.9971C18.8074 11.7103 20 13.3876 20 15.3379V17.9277H13.7617V17.4551C13.7617 16.0393 12.9751 14.8039 11.8164 14.1621C12.3607 13.6673 12.7031 12.9539 12.7031 12.1621C12.7031 11.9232 12.6717 11.6914 12.6133 11.4707C12.8956 11.2745 13.2 11.108 13.5225 10.9766ZM10 10.6328C10.8457 10.6328 11.5312 11.3184 11.5312 12.1641C11.5312 13.0098 10.8457 13.6953 10 13.6953C9.15431 13.6953 8.46875 13.0098 8.46875 12.1641C8.4688 11.3184 9.15434 10.6329 10 10.6328ZM4.70508 6.39844C5.80407 6.39854 6.69531 7.28966 6.69531 8.38867C6.69521 9.4876 5.804 10.3788 4.70508 10.3789C3.60607 10.3789 2.71494 9.48766 2.71484 8.38867C2.71484 7.2896 3.606 6.39844 4.70508 6.39844ZM15.334 6.39844C16.4312 6.39854 17.3242 7.2914 17.3242 8.38867C17.3241 9.48585 16.4312 10.3788 15.334 10.3789C14.2367 10.3789 13.3439 9.48592 13.3438 8.38867C13.3438 7.29138 14.2367 6.39844 15.334 6.39844ZM11.793 0C13.1104 0.000238079 14.1786 1.06827 14.1787 2.38574C14.1787 3.7008 13.0604 5.24603 9.99707 7.16406C6.93404 5.24616 5.81641 3.70074 5.81641 2.38574C5.81648 1.06817 6.88457 7.00902e-05 8.20215 0C8.91808 0 9.55973 0.316065 9.99707 0.81543C10.4344 0.315994 11.077 0 11.793 0Z" fill="white"/>
+                            </svg>
+                            SỔ LIÊN LẠC
+                            <span class="header-new-tag" aria-label="New">
+                                <span class="new-wave-text"><span class="wave-char">N</span><span class="wave-char">e</span><span class="wave-char">w</span></span>
+                            </span>
+                        </a>
+                    </div>
+            </div>
+        </div>
+  
+</nav>
+<script src="https://static-xx.vuihoc.vn/theme/vuihoc/js/lottie.min.js?v=11.58" defer></script>
+<script type="text/javascript" src="https://static-xx.vuihoc.vn/theme/vuihoc/js/javascript-time-ago.min.js?v=11.58"></script>
+<script>
+    TimeAgo.addDefaultLocale({
+        locale: 'vi',
+        now: {
+        now: {
+            current: "bây giờ",
+            future: "sắp tới",
+            past: "vừa xong"
+        }
+        },
+        long: {
+            second: {
+                past: "{0} giây trước",
+                future: "trong {0} giây"
+            },
+            minute: {
+                past: "{0} phút trước",
+                future: "trong {0} phút"
+            },
+            hour: {
+                past: "{0} giờ trước",
+                future: "trong {0} giờ"
+            },
+            day: {
+                past: "{0} ngày trước",
+                future: "trong {0} ngày"
+            },
+            week: {
+                past: "{0} tuần trước",
+                future: "trong {0} tuần"
+            },
+            month: {
+                past: "{0} tháng trước",
+                future: "trong {0} tháng"
+            },
+            year: {
+                past: "{0} năm trước",
+                future: "trong {0} năm"
+            },
+        }
+    })
+    var timeAgoJs = new TimeAgo('vi-VN')
+</script>
+    
+
+<div id="notificationDuo" v-if="showModal">
+    <div class="notificationDuo__content">
+        <svg @click="hideModal()" width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15.625 13.5781C16.0469 14.0469 16.0469 14.75 15.625 15.1719C15.1562 15.6406 14.4531 15.6406 14.0312 15.1719L8.5 9.59375L2.92188 15.1719C2.45312 15.6406 1.75 15.6406 1.32812 15.1719C0.859375 14.75 0.859375 14.0469 1.32812 13.5781L6.90625 8L1.32812 2.42188C0.859375 1.95312 0.859375 1.25 1.32812 0.828125C1.75 0.359375 2.45312 0.359375 2.875 0.828125L8.5 6.45312L14.0781 0.875C14.5 0.40625 15.2031 0.40625 15.625 0.875C16.0938 1.29688 16.0938 2 15.625 2.46875L10.0469 8L15.625 13.5781Z" fill="#A0A0A0"/>
+        </svg>
+
+        <img class="notificationDuo__img" src="https://static-xx.vuihoc.vn/assets/imgs/duo/cat_flag.png" alt="img">
+        <div class="notificationDuo__text">
+            <div>Thông báo</div>
+            <div>Sắp bắt đầu năm học mới, lớp hiện tại của bạn đang là lớp {{gradeId}}, bạn có muốn thay đổi lớp không?</div>
+        </div>
+        <div class="notificationDuo__btn">
+            <button @click="showChoiceGrade()">Thay đổi lớp</button>
+            <button @click="skip()">Giữ nguyên lớp hiện tại</button>
+        </div>
+    </div>
+</div>
+<style>
+    #notificationDuo{
+        display : none;
+    }
+
+</style>
+    <!-- include_once __DIR__ . '/../tpl/headerBackground.php'; -->
+
+    <div class="event-banner" style="text-align: center!important;">
+    <!--<a href="javascript:;" onclick="courseAdviceModal.showModal()" title="Combo 3 giỏi: Toán - Tiếng Việt - Tiếng Anh">
+        <img style="max-width: 100%" src="/theme/vuihoc/imgs/banner/banner-goc-hoc-tap-20200612.jpg" alt="Combo 3 giỏi: Toán - Tiếng Việt - Tiếng Anh">
+    </a>-->
+</div>
+
+<div class="event-banner" style="text-align: center!important;">
+    <a href="javascript:;" onclick="courseAdviceModal.showModal()" title="img">
+        <img style="max-width: 100%" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/banner/banner_new.png" alt="img">
+    </a>
+</div>
+
+<div class="container-fluid breadcrumb_sec">
+    <div class="row breadcrumbBar">
+        <div class="container">
+            <div class="row">
+                <ol class="breadcrumb">
+                    <li><a href="/"><i class="fas fa-home"></i></a></li>
+                    <li><a href="/tin"><span>Góc học tập</span></a></li>
+                    <li class="active"><span>Các phép tính trong tập hợp số tự nhiên toán 6</span></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="application/ld+json">
+    {
+        "@context": "https:\/\/schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                    "@id": "https://vuihoc.vn",
+                    "name": "Trang chủ"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                    "@id": "https://vuihoc.vn/tin",
+                    "name": "Tin tức"
+                }
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                    "@id": "https://vuihoc.vn/tin/thcs-cac-phep-tinh-trong-tap-hop-so-tu-nhien-toan-6-4339.html",
+                    "name": "Các phép tính trong tập hợp số tự nhiên toán 6"
+                }
+            }
+        ]
+    }
+
+</script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://vuihoc.vn/tin/thcs-cac-phep-tinh-trong-tap-hop-so-tu-nhien-toan-6-4339.html"
+        },
+        "headline": "Các phép tính trong tập hợp số tự nhiên toán 6",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/00d3_cac-phep-tinh-trong-tap-hop-so-tu-nhien.png"
+        },
+        "datePublished": "2024-08-14T16:41:09+07:00",
+        "dateModified": "2024-08-15T16:09:16+07:00",
+        "author": {
+            "@type": "Person",
+            "name": "Hoàng Uyên"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Vuihoc.vn",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://vuihoc.vn/favicon.ico",
+                "width": 48,
+                "height": 48
+            }
+        }
+    }
+
+</script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hoàng Uyên",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Thanh Xuân",
+            "addressRegion": "Hà Nội",
+            "postalCode": "100000",
+            "streetAddress": "Toà nhà Rivera Park, 69 Vũ Trọng Phụng, Thanh Xuân Trung, Thanh Xuân, Hà Nội"
+        },
+        "gender": "Female",
+        "memberOf": "Vuihoc.vn",
+        "nationality": "Việt Nam",
+        "jobTitle": "Trợ giảng",
+        "telephone": "0987810990",
+        "url": "https://vuihoc.vn"
+    }
+
+</script>
+<div class="container-fluid news_article_sec">
+    <div class="container adjust-container-768">
+        <div class="content-sheet">
+            <div class="org_row row">
+                <div class="col-xs-8 left">
+                    <div class="article ">
+                        <!--article-->
+                        <h1 class="title">Các phép tính trong tập hợp số tự nhiên toán 6</h1>
+                        <div class="infor">
+                        <span>
+                            Tác giả <span class="name">Hoàng Uyên</span>
+                            <span class="date"><i class="fas fa-clock"></i>
+                                16:09 15/08/2024</span>
+                                                        <span class="seen"><i class="fas fa-eye"></i> 8,485</span>
+                                                                                    <span><i class="fas fa-tag"></i></span> Tag
+                                                                                        <a class="title_tag" href="/tag/lop-6-16.html">Lớp 6</a>
+                                                    </span>
+                        </div>
+                        <div class="social-container">
+                            <div class="addthis_inline_share_toolbox" style="display: inline-block"></div>
+                            <div class="zalo-share">
+                                <div class="zalo-share-button"
+                                     data-oaid="579745863508352884" data-layout="1" data-color="blue"
+                                     data-customize=false>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <p class="excerpt">
+                            Theo dõi bài học các phép tính trong tập hợp số tự nhiên để biết cách thực hiện phép tính cộng, trừ, nhân, chia trong tập hợp số tự nhiên và vận dụng được các tính chất phép toán để tính toán một cách hợp lý.                        </p>
+                                                    <div class="top-img">
+                                <img class="img-responsive center-block"
+                                     src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/00d3_cac-phep-tinh-trong-tap-hop-so-tu-nhien.png"
+                                     alt="Các phép tính trong tập hợp số tự nhiên toán 6">
+                            </div>
+                                                <!-- mục lục bài viết -->
+                        <div id="section__new">
+                            <div class="section__table_of_contents">
+                                <div class="head__section" @click="showListSection = !showListSection">
+                                    <i class="fas fa-list-ol"></i>
+                                    <span>Mục lục bài viết</span>
+                                    <i v-if="showListSection" class="fas fa-chevron-down"></i>
+                                    <i v-else class="fas fa-chevron-right"></i>
+                                </div>
+                                <div v-if="showListSection" class="body__section">
+                                    <div v-for="(section,index) in tableOfContents" class="one__section" :key="index">
+                                        <div class="one__section--title" @click="scrollToTitle($event,'h2',index,null,true)">{{ section?.element?.title }}</div>
+                                        <div v-if="section?.subsections?.length" class="list__of__section">
+                                            <div v-for="(item,titleIndex) in section?.subsections" :key="titleIndex" @click="scrollToTitle($event,'h3',index,titleIndex,true)">
+                                                {{ item?.title }}
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="table__of__contents">
+                                <div v-if="!showList" class="__btn" @click="showList = !showList">
+                                    <i class="fas fa-list-ol"></i>
+                                </div>
+                                <div v-if="showList" class="__table" :key="keyRender">
+                                    <div class="__table_title">Mục lục bài viết
+                                        <span @click="closeList()">x</span>
+                                    </div>
+                                    <div v-for="(section,index) in tableOfContents" class="one__section" :key="index">
+                                        <div class="__table_section" :key="'section_'+index" @click="scrollToTitle($event,'h2',index)">{{section?.element?.title}}</div>
+                                        <div v-if="section?.subsections?.length" class="child" :key="'child_'+index">
+                                            <div v-for="(item,titleIndex) in section?.subsections" :key="titleIndex"  @click="scrollToTitle($event,'h3',index,titleIndex)">{{item?.title}}</div>
+                                        </div>   
+                                    </div>                         
+                                </div>                                   
+                            </div>
+                        </div>
+                        <!-- end mục lục bài viết -->
+                        <div class="content" id="content__page">
+                            <h2><span style="color:#2980b9"><span style="font-size:22px"><strong>1. Các phép tính trong tập hợp số tự nhiên</strong></span></span></h2>
+
+<h3><strong><span style="font-size:20px">1.1 Phép cộng số tự nhiên</span></strong></h3>
+
+<p><span style="font-size:20px">- Phép cộng hai số tự nhiên a và b cho ta một số tự nhiên gọi là tổng của chúng, kí hiệu là a + b.</span></p>
+
+<p><span style="font-size:20px">- Có thể minh họa phép cộng nhờ tia số. Ví dụ minh họa phép cộng 3 + 4 = 7 như hình dưới đây:&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/3f5a_cac-phep-tinh-trong-tap-hop-so-tu-nhien-1.png" style="height:162px; width:303px" /></span></p>
+
+<p><span style="font-size:20px">- Phép cộng số tự nhiên có các tính chất sau:&nbsp;</span></p>
+
+<ul>
+	<li><span style="font-size:20px">&nbsp;Giao hoán: a + b = b + a</span></li>
+	<li><span style="font-size:20px">Kết hợp (a + b) + c = a + (b + c)&nbsp;</span></li>
+</ul>
+
+<p><span style="font-size:20px">- Chú ý:&nbsp;</span></p>
+
+<ul>
+	<li><span style="font-size:20px">a + 0&nbsp; = 0 + a = a</span></li>
+	<li><span style="font-size:20px">Tổng (a + b) + c hay a + (b + c) gọi là tổng của ba số a, b và c và viết gọn là a + b + c</span></li>
+</ul>
+
+<h3><strong><span style="font-size:20px">1.2 Phép trừ số tự nhiên</span></strong></h3>
+
+<p><span style="font-size:20px">- Với hai số tự nhiên a, b đã cho, nếu có số tự nhiên c sao cho a = b + c thì ta có phép trừ a - b = c.&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/cab2_cac-phep-tinh-trong-tap-hop-so-tu-nhien-2.png" style="height:76px; width:192px" /></span></p>
+
+<h3><strong><span style="font-size:20px">1.3 Phép nhân số tự nhiên</span></strong></h3>
+
+<p><span style="font-size:20px">- Phép nhân hai số tự nhiên a và b cho ta một số tự nhiên gọi là tích của a và b, kí hiệu là a x b hoặc a.b</span></p>
+
+<p><span style="font-size:20px">a.b = a + a + a +...+ a (b số hạng)&nbsp;</span></p>
+
+<p><span style="font-size:20px">- Nếu các thừa số đều bằng chữ, hoặc chỉ có một thừa số bằng số thì ta có thể không viết dấu nhân giữa các thừa số. Chẳng hạn:&nbsp; a.b = ab; 2.m = 2m</span></p>
+
+<p><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/121c_cac-phep-tinh-trong-tap-hop-so-tu-nhien-3.png" style="height:92px; width:221px" /></p>
+
+<p><span style="font-size:20px">- Phép nhân có các tính chất:&nbsp;</span></p>
+
+<ul>
+	<li><span style="font-size:20px">Giao hoán: ab = ba</span></li>
+	<li><span style="font-size:20px">Kết hợp: (ab)c = a(bc)</span></li>
+	<li><span style="font-size:20px">Phân phối của phép nhân với phép cộng: a(b + c) = ab + ac</span></li>
+	<li><span style="font-size:20px">Phân phối của phép nhân với phép trừ: a(b - c) = ab - ac</span></li>
+</ul>
+
+<p><span style="font-size:20px">- Chú ý:&nbsp;</span></p>
+
+<ul>
+	<li><span style="font-size:20px">a.1 = 1.a = a; a.0 = 0.a = 0;&nbsp;</span></li>
+	<li><span style="font-size:20px">Tích (ab)c hay a(bc) gọi là tích của ba số a,b,c và viết gọn là abc.&nbsp;</span></li>
+</ul>
+
+<h3><strong><span style="font-size:20px">1.4 Phép chia số tự nhiên&nbsp;</span></strong></h3>
+
+<p><span style="font-size:20px">- Với hai số tự nhiên a và b đã cho (b khác 0), ta luôn tìm được đúng hai số tự nhiên q và r sao cho a = bq + r, trong đó 0&nbsp;$\large \leq $ r &lt; b.&nbsp;</span></p>
+
+<p><span style="font-size:20px">+ Nếu r = 0 thì ta có phép chia hết a : b = q ; trong đó a là số bị chia, q là thương.&nbsp;</span></p>
+
+<p><span style="font-size:20px">+ Nếu r&nbsp;$\large \neq &nbsp;$ 0 thì ta có phép chia có dư a : b = q (dư r); trong đó a là số bị chia, q là thương và r là số dư.</span></p>
+
+<p><span style="font-size:20px">- Ví dụ:&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/f1d4_cac-phep-tinh-trong-tap-hop-so-tu-nhien-4.png" style="height:220px; width:471px" /></span></p>
+
+<h2><span style="color:#2980b9"><span style="font-size:22px"><strong>2. Bài tập về các phép tính trong tập hợp số tự nhiên toán 6&nbsp;</strong></span></span></h2>
+
+<h3><strong><span style="font-size:20px">2.1 Bài tập sách toán 6 kết nối tri thức</span></strong></h3>
+
+<p><span style="font-size:20px">Bài 1.17 trang 16 sgk toán 6/1 kết nối tri thức</span></p>
+
+<p><span style="font-size:20px">a)&nbsp;63 548 + 19 256 = 82 804.</span></p>
+
+<p><span style="font-size:20px">b)&nbsp;129 107 – 34 693 = 94 414.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.18&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Áp dụng tính chất giao hoán của phép cộng ta có:</span></p>
+
+<p><span style="font-size:20px">? + 2 895 = 2 895 + ? = 2 895 + 6 789. Suy ra "?" có giá trị 6 789.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.19&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">a) 7 + x = 362</span></p>
+
+<p><span style="font-size:20px">x = 362 - 7</span></p>
+
+<p><span style="font-size:20px">x = 355</span></p>
+
+<p><span style="font-size:20px">Vậy x = 355.</span></p>
+
+<p><span style="font-size:20px">b) 25 - x = 15</span></p>
+
+<p><span style="font-size:20px">x = 25 – 15</span></p>
+
+<p><span style="font-size:20px">x = 10</span></p>
+
+<p><span style="font-size:20px">Vậy x = 10.</span></p>
+
+<p><span style="font-size:20px">c) x - 56 = 4</span></p>
+
+<p><span style="font-size:20px">x = 56 + 4</span></p>
+
+<p><span style="font-size:20px">x = 60</span></p>
+
+<p><span style="font-size:20px">Vậy x = 60.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.20&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Do năm 2020, dân số Việt Nam tăng 876 473 người so với năm 2019 nên</span></p>
+
+<p><span style="font-size:20px">Dân số Việt Nam năm 2020 là:</span></p>
+
+<p><span style="font-size:20px">96 462 106 + 876 473 = 97 338 579 (người)</span></p>
+
+<p><span style="font-size:20px">Vậy dân số Việt Nam năm 2020 là 97 338 579 người.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.21&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Tổng số lượt hành khách mà nhà ga số 1 và số 2 có thể tiếp nhận mỗi năm là:</span></p>
+
+<p><span style="font-size:20px">6 526 300 + 3 514 500 = 10 040 800 (lượt)</span></p>
+
+<p><span style="font-size:20px">Do tổng số khách cả ba nhà ga mà sân bay có thể tiếp nhận mỗi năm khoảng 22 851 200 lượt khách hàng nên</span></p>
+
+<p><span style="font-size:20px">Số lượt hành khách mà nhà ga số 3 có thể tiếp nhận mỗi năm là:</span></p>
+
+<p><span style="font-size:20px">22 851 200 - 10 040 800 = 12 810 400 (lượt)</span></p>
+
+<p><span style="font-size:20px">Đáp số: 12 810 400 lượt hành khách.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.22&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">a) 285 + 470 + 115 + 230</span></p>
+
+<p><span style="font-size:20px">= 285 + 115 + 470 + 230 (tính chất giao hoán)</span></p>
+
+<p><span style="font-size:20px">= (285 + 115) + (470 + 230) (tính chất kết hợp)&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 400 + 700 = 1 100</span></p>
+
+<p><span style="font-size:20px">b) 571 + 216 + 129 + 124</span></p>
+
+<p><span style="font-size:20px">= 571 + 129 + 216 + 124 (tính chất giao hoán)</span></p>
+
+<p><span style="font-size:20px">= (571 + 129) + (216 + 124) (tính chất kết hợp)</span></p>
+
+<p><span style="font-size:20px">= 700 + 340 = 1 040</span></p>
+
+<p><span style="font-size:20px"><strong>Bài 1.23&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</strong></span></p>
+
+<p><span style="font-size:20px">a)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/bae8_cac-phep-tinh-trong-tap-hop-so-tu-nhien-8.png" style="height:136px; width:62px" /></span></p>
+
+<p><span style="font-size:20px">b)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/48fd_cac-phep-tinh-trong-tap-hop-so-tu-nhien-9.png" style="height:162px; width:70px" /></span></p>
+
+<p><span style="font-size:20px">c)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/4350_cac-phep-tinh-trong-tap-hop-so-tu-nhien-10.png" style="height:153px; width:66px" /></span></p>
+
+<p><span style="font-size:20px">d)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/6480_cac-phep-tinh-trong-tap-hop-so-tu-nhien-11.png" style="height:159px; width:72px" /></span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.24&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">a) 125 . 10 = 1 250.</span></p>
+
+<p><span style="font-size:20px">b) 2 021 . 100 = 202 100.</span></p>
+
+<p><span style="font-size:20px">c) 1 991 . 25 . 4 = 1 991 . (25 . 4) = 1 991 . 100 = 199 100.</span></p>
+
+<p><span style="font-size:20px">d) 3 025 . 125 . 8 = 3 025 . (125 . 8) = 3 025 . 1 000 = 3 025 000.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.25&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">a) 125 . 101 = 125 . (100 + 1) = 125 . 100 + 125 . 1 = 12 500 + 125 = 12 625.</span></p>
+
+<p><span style="font-size:20px">b) 21 . 49 = 21 . (50 - 1) = 21 . 50 - 21 . 1 = 1 050 - 21 = 1 029.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.26&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Mỗi phòng có thể xếp số học sinh ngồi là:</span></p>
+
+<p><span style="font-size:20px">4. 11 = 44 (học sinh)</span></p>
+
+<p><span style="font-size:20px">Trường có thể nhận nhiều nhất số học sinh là:</span></p>
+
+<p><span style="font-size:20px">44 . 50 = 2 200 (học sinh)</span></p>
+
+<p><span style="font-size:20px">Vậy trường có thể nhiều nhất 2 200 học sinh.</span></p>
+
+<p><span style="font-size:20px">Bài 1.27&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></p>
+
+<p><span style="font-size:20px">a)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/84cb_cac-phep-tinh-trong-tap-hop-so-tu-nhien-12.png" style="height:76px; width:64px" /></span></p>
+
+<p><span style="font-size:20px">Ta có: 1 092 : 91 = 12</span></p>
+
+<p><span style="font-size:20px">Vậy thương trong phép chia là 12, số dư là 0.</span></p>
+
+<p><span style="font-size:20px">b)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/9a37_cac-phep-tinh-trong-tap-hop-so-tu-nhien-13.png" style="height:141px; width:112px" /></span></p>
+
+<p><span style="font-size:20px">Ta có: 2 059 : 17 = 121 (dư 2)</span></p>
+
+<p><span style="font-size:20px">Vậy thương trong phép chia là 121, số dư là 2.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.28&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Hai lần số dân tỉnh Bắc Giang là: 1 803 950 . 2 = 3 607 900 (người)</span></p>
+
+<p><span style="font-size:20px">Vì hai lần số dân tỉnh Bắc Giang kém dân số Thanh Hóa là 32 228 người do đó</span></p>
+
+<p><span style="font-size:20px">Số dân tỉnh Thanh Hóa là:</span></p>
+
+<p><span style="font-size:20px">3 607 900 + 32 228 = 3 640 128 (người)</span></p>
+
+<p><span style="font-size:20px">Vậy số dân tỉnh Thanh Hóa là 3 640 128 người.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.29&nbsp;trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Vì 997 : 5 = 199 (dư 2) nên xếp đủ 199 chiếc ghế và còn thừa 2 học sinh và phải dùng thêm 1 chiếc ghế để có chỗ cho 2 học sinh.</span></p>
+
+<p><span style="font-size:20px">Vậy cần dùng ít nhất: 199 + 1 = 200 (ghế băng).</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1.30 trang 16 sgk toán 6/1 kết nối tri thức</span></strong></p>
+
+<p><span style="font-size:20px">Vì 1 290 : 45 = 28 (dư 30) nên xếp đủ 28 chuyến xe thì còn dư 30 kiện hàng, và phải dùng thêm 1 chuyến xe nữa để chở hết 30 kiện hàng đó.</span></p>
+
+<p><span style="font-size:20px">Vậy, cần ít nhất là: 28 + 1 = 29 (chuyến).</span></p>
+
+<p><span style="color:#e74c3c"><span style="font-size:20px"><em><strong>Khóa học DUO cung cấp cho các em nền tảng kiến thức vững chắc, bứt phá điểm 9+ trong mọi bài kiểm tra trên lớp.</strong></em></span></span></p>
+
+<p><a href="https://vuihoc.to/SEO_giaovientop5bin" target="_blank"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/04/10/33e7_photo_2024-04-01_16-16-56.jpg" /></a></p>
+
+<h3><strong><span style="font-size:20px">2.2&nbsp;Bài tập sách toán 6 chân trời sáng tạo&nbsp;</span></strong></h3>
+
+<p><strong><span style="font-size:20px">Bài 1 trang 15 sgk toán 6/1 chân trời sáng tạo</span></strong></p>
+
+<p><span style="font-size:20px">a) 2021 + 2022 + 2023 + 2024 + 2025 + 2026 + 2027 + 2028 + 2029</span></p>
+
+<p><span style="font-size:20px">= (2021 + 2029) + (2022 + 2028) + (2023 + 2027) + (2024 + 2026) + 2025</span></p>
+
+<p><span style="font-size:20px">= 4050 + 4050 + 4050 + 4050 + 2025</span></p>
+
+<p><span style="font-size:20px">= 4050.4 + 2025 = 16 200 + 2025&nbsp; = 18 225.</span></p>
+
+<p><span style="font-size:20px">b) 30.40.50.60</span></p>
+
+<p><span style="font-size:20px">= (30.60).(40.50) = 1 800 . 2 000</span></p>
+
+<p><span style="font-size:20px">=3 600 000.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 2&nbsp;trang 15 sgk toán 6/1 chân trời sáng tạo</span></strong></p>
+
+<p><span style="font-size:20px">Số tiền mẹ Bình mua đồ dùng học tập cho Bình là:</span></p>
+
+<p><span style="font-size:20px">9.6 500 + 5.4 500 + 2.5 000 = 58 500 + 22 500 + 10 000 = 91 000 (đồng).</span></p>
+
+<p><span style="font-size:20px">Vậy tổng số tiền mẹ Bình đã mua hết là 91 000 đồng.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 3&nbsp;trang 15 sgk toán 6/1 chân trời sáng tạo</span></strong></p>
+
+<p><span style="font-size:20px">Từ lúc đúng 8 giờ đến lúc 12 giờ &nbsp;trưa cùng ngày, đồng hồ đã đánh:</span></p>
+
+<p><span style="font-size:20px">8 + 9 + 10 + 11 + 12 = 50 (tiếng “boong”)</span></p>
+
+<p><span style="font-size:20px">Vậy từ lúc đúng 8 giờ đến lúc 12 giờ &nbsp;trưa cùng ngày, nó đánh tất cả 50 tiếng “boong”.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 4&nbsp;trang 15 sgk toán 6/1 chân trời sáng tạo</span></strong></p>
+
+<p><span style="font-size:20px">Độ dài đường xích đạo dài gấp số lần khoảng cách giữa hai thành phố Hà Nội và Hồ Chí Minh là:</span></p>
+
+<p><span style="font-size:20px">40 000 : 2 000 = 20 (lần)</span></p>
+
+<p><span style="font-size:20px">Vậy độ dài đường xích đạo dài gấp 20 lần khoảng cách giữa hai thành phố Hà Nội và Hồ Chí Minh.</span></p>
+
+<h3><strong><span style="font-size:20px">2.3&nbsp;Bài tập sách toán 6 cánh diều&nbsp;</span></strong></h3>
+
+<p><span style="font-size:20px">A. Bài tập phép cộng trừ số tự nhiên</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1 trang 16 sgk toán 6/1 cánh diều&nbsp;</span></strong></p>
+
+<p><span style="font-size:20px">a) 127 + 39 + 73&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 127 + 73 + 39 (tính chất giao hoán)</span></p>
+
+<p><span style="font-size:20px">= (127 + 73) + 39 (tính chất kết hợp)</span></p>
+
+<p><span style="font-size:20px">= 200 + 39</span></p>
+
+<p><span style="font-size:20px">= 239.</span></p>
+
+<p><span style="font-size:20px">b) 135 + 360 + 65 + 40&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 135 + 65 + 360 + 40 (tính chất giao hoán)</span></p>
+
+<p><span style="font-size:20px">= (135 + 65) + (360 + 40) (tính chất kết hợp)</span></p>
+
+<p><span style="font-size:20px">= 200 + 400</span></p>
+
+<p><span style="font-size:20px">= 600.&nbsp;</span></p>
+
+<p><span style="font-size:20px">c) 417 – 17 – 299&nbsp;</span></p>
+
+<p><span style="font-size:20px">= (417 – 17) – 299 (tính chất kết hợp)</span></p>
+
+<p><span style="font-size:20px">= 400 – 299</span></p>
+
+<p><span style="font-size:20px">= 101.</span></p>
+
+<p><span style="font-size:20px">d) 981 – 781 + 29&nbsp;</span></p>
+
+<p><span style="font-size:20px">= (981 – 781) + 29 (tính chất kết hợp)</span></p>
+
+<p><span style="font-size:20px">= 200 + 29</span></p>
+
+<p><span style="font-size:20px">= 229.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 2&nbsp;trang 16 sgk toán 6/1 cánh diều&nbsp;</span></strong></p>
+
+<p><span style="font-size:20px">a) 79 + 65 = 79 + (21 + 44) = (79 + 21) + 44 = 100 + 44 = 144.</span></p>
+
+<p><span style="font-size:20px">b) 996 + 45 = 996 + (4 + 41) = (996 + 4) + 41 = 1000 + 41 = 1041.</span></p>
+
+<p><span style="font-size:20px">c) 37 + 198 = (35 + 2) + 198 = 35 + (2 + 198) = 35 + 200 = 235.</span></p>
+
+<p><span style="font-size:20px">d) 3 492 + 319 = 3 492 + (8 + 311) = (3 492 + 8) + 311 = 3 500 + 311 = 3 811.&nbsp;</span></p>
+
+<p><strong><span style="font-size:20px">Bài 3&nbsp;trang 17&nbsp;sgk toán 6/1 cánh diều&nbsp;</span></strong></p>
+
+<p><span style="font-size:20px">a) 321 – 96 = (321 + 4) – (96 + 4) = 325 – 100 = 225.</span></p>
+
+<p><span style="font-size:20px">b) 1 454 – &nbsp;997 = (1 454 + 3) – (997 + 3) = 1 457 – 1 000 = 457.</span></p>
+
+<p><span style="font-size:20px">c) 561 – 195 = (561 + 5) – (195 + 5) = 566 – 200 = 366.</span></p>
+
+<p><span style="font-size:20px">d) 2 572 – 994 = (2 572 + 6) – (994 + 6) = 2 578 – 1000 = 1 578.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 4&nbsp;trang 17&nbsp;sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">a) Quãng đường từ ga Gia Lâm đến ga Hải Dương là: 57 – 5 = 52 (km)&nbsp;</span></p>
+
+<p><span style="font-size:20px">Quãng đường từ ga Hải Dương đến ga Hải Phòng là:&nbsp;102 – 57 = 45 (km).</span></p>
+
+<p><span style="font-size:20px">b)&nbsp;Thời gian tàu đi từ ga Hà Nội đến ga Hải Dương là:&nbsp;7 giờ 15 phút – 6 giờ = 1 giờ 15 phút</span></p>
+
+<p><span style="font-size:20px">Thời gian tàu đi từ ga Hà Nội đến ga Hải Phòng là:&nbsp;8 giờ 25 phút – 6 giờ = 2 giờ 25 phút</span></p>
+
+<p><span style="font-size:20px">c)&nbsp;Thời gian tàu dừng ở ga Hải Dương là:&nbsp;7 giờ 20 phút – 7 giờ 15 phút = 5 phút</span></p>
+
+<p><span style="font-size:20px">Thời gian tàu dừng ở ga Phú Thái là:&nbsp;7 giờ 48 phút – 7 giờ 46 phút = 2 phút</span></p>
+
+<p><span style="font-size:20px">d)&nbsp;Thời gian tàu đi (kể cả thời gian dừng tại mỗi ga) từ ga Gia Lâm đến ga Hải Phòng là:&nbsp;</span></p>
+
+<p><span style="font-size:20px">8 giờ 25 phút – 6 giờ 16 phút = 2 giờ 9 phút</span></p>
+
+<p><span style="font-size:20px">Tổng thời gian dừng nghỉ của tàu khi đi từ ga Gia Lâm đến ga Hải Phòng là:&nbsp;2 phút + 5 phút + 2 phút + 2 phút = 11 phút</span></p>
+
+<p><span style="font-size:20px">Thời gian thực chạy của tàu trên quãng đường từ ga Gia Lâm đến ga Hải Phòng là:</span></p>
+
+<p><span style="font-size:20px">2 giờ 9 phút – 11 phút = 1 giờ 58 phút</span></p>
+
+<p><strong><span style="font-size:20px">Bài 5&nbsp;trang 17&nbsp;sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">a) Lượng nước mà cơ thể một người trưởng thành mấy đi trong một ngày khoảng:</span></p>
+
+<p><span style="font-size:20px">450 + 550 + 150 + 350 + 1 500 = 3 000 (ml nước)</span></p>
+
+<p><span style="font-size:20px">b)&nbsp;Lượng nước một người thành&nbsp;cần phải uống thêm để cân bằng lượng nước đã mất trong ngày là:</span></p>
+
+<p><span style="font-size:20px">3 000&nbsp;– 1 000 = 2 000 (ml nước)</span></p>
+
+<p><strong><span style="font-size:20px">Bài 6&nbsp;trang 17&nbsp;sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">Sử dụng máy tính cần tay ta tính được:</span></p>
+
+<p><span style="font-size:20px">a) 1 234 + 567 = 1 801;&nbsp;</span></p>
+
+<p><span style="font-size:20px">b) 413 – 256 = 157;</span></p>
+
+<p><span style="font-size:20px">c) 654 – 450 – 74 = 130.&nbsp;</span></p>
+
+<p><span style="font-size:20px">B. Bài tập phép nhân chia&nbsp;số tự nhiên</span></p>
+
+<p><strong><span style="font-size:20px">Bài 1 trang 21 sgk toán 6/1 cánh diều&nbsp;</span></strong></p>
+
+<p><span style="font-size:20px">a) a.0 = 0</span></p>
+
+<p><span style="font-size:20px">b) a : 1 = a</span></p>
+
+<p><span style="font-size:20px">c) 0 : a = 0</span></p>
+
+<p><strong><span style="font-size:20px">Bài 2&nbsp;trang 21 sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">a) 50 . 347 . 2&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 50 . 2 . 347 (tính chất giao hoán)</span></p>
+
+<p><span style="font-size:20px">= (50 . 2) . 347 (tính chất kết hợp)</span></p>
+
+<p><span style="font-size:20px">= 100 . 347&nbsp; = 34 700.&nbsp;</span></p>
+
+<p><span style="font-size:20px">b) 36 . 97 + 97 . 64&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 97 . 36 + 97 . 64 (tính chất giao hoán đối với phép nhân)</span></p>
+
+<p><span style="font-size:20px">= 97 . (36 + 64) (tính chất phân phối của phép nhân đối với phép cộng)</span></p>
+
+<p><span style="font-size:20px">= 97 . 100&nbsp; = 9 700.&nbsp;</span></p>
+
+<p><span style="font-size:20px">c) 157 . 289 – 289 . 57&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 289 . 157 – 289 . 57 (tính chất giao hoán đối với phép nhân)&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 289 . (157 – 57) (tính chất phân phối của phép nhân đối với phép trừ)&nbsp;</span></p>
+
+<p><span style="font-size:20px">= 289 . 100&nbsp; = 28 900.&nbsp;</span></p>
+
+<p><span style="font-size:20px">Bài 3&nbsp;trang 21 sgk toán 6/1 cánh diều</span></p>
+
+<p><span style="font-size:20px">a)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/22f2_cac-phep-tinh-trong-tap-hop-so-tu-nhien-5.png" style="height:222px; width:80px" /></span></p>
+
+<p><span style="font-size:20px">b)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/e241_cac-phep-tinh-trong-tap-hop-so-tu-nhien-6.png" style="height:142px; width:123px" /></span></p>
+
+<p><span style="font-size:20px">c)&nbsp;</span></p>
+
+<p><span style="font-size:20px"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/14/e2d2_cac-phep-tinh-trong-tap-hop-so-tu-nhien-7.png" style="height:143px; width:135px" /></span></p>
+
+<p><strong><span style="font-size:20px">Bài 4&nbsp;trang 21 sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">Đổi 2 lít = 2 000 ml (đã được học quy tắc đổi ở Tiểu học)</span></p>
+
+<p><span style="font-size:20px">Vì mỗi gói Oresol pha với 200ml nước nên bệnh nhân đó cần dùng số gói Oresol là:&nbsp;</span></p>
+
+<p><span style="font-size:20px">2 000 : 200 = 10 (gói)</span></p>
+
+<p><span style="font-size:20px">Vậy bệnh nhân cần dùng 10 gói Oresol. &nbsp;&nbsp;</span></p>
+
+<p><strong><span style="font-size:20px">Bài 5&nbsp;trang 21 sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">Đội tình nguyện có 130 người, mỗi xe thì chở được 45 người.</span></p>
+
+<p><span style="font-size:20px">Ta thực hiện phép chia 130 : 45&nbsp;= 2 (dư 40)&nbsp;</span></p>
+
+<p><span style="font-size:20px">Nên ta cần thêm 1 xe nữa để chở 40 người dư.</span></p>
+
+<p><span style="font-size:20px">Do đó số xe ít nhất mà đội tình nguyện cần thuê để chở hết 130 người là:&nbsp;</span></p>
+
+<p><span style="font-size:20px">2 + 1 = 3 (xe)</span></p>
+
+<p><span style="font-size:20px">Vậy đội tình nguyện cần thuê ít nhất 3 xe để di chuyển.&nbsp;</span></p>
+
+<p><strong><span style="font-size:20px">Bài 6&nbsp;trang 21 sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">Đổi: 210 cm<sup>2</sup>&nbsp;= 21 000 mm<sup>2</sup>&nbsp;</span></p>
+
+<p><span style="font-size:20px">Cứ 1 mm<sup>2</sup>&nbsp;lá thầu dầu có khoảng 500 000 lục lạp</span></p>
+
+<p><span style="font-size:20px">Do đó 210 cm<sup>2</sup>&nbsp;hay 21 000 mm<sup>2</sup>&nbsp;lá thầu dầu có số lục lạp là:</span></p>
+
+<p><span style="font-size:20px">500 000 . 21 000 = 10 500 000 000 (lục lạp)</span></p>
+
+<p><span style="font-size:20px">Vậy số lục lạp trên một chiếc lá thầu dầu có diện tích khoảng 210 cm<sup>2</sup>&nbsp;là 10 500 000 000 lục lạp.</span></p>
+
+<p><strong><span style="font-size:20px">Bài 7&nbsp;trang 21 sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">a) 1 mẫu = 10 sào</span></p>
+
+<p><span style="font-size:20px">1 sào ruộng cần gieo khoảng 2 kg thóc giống</span></p>
+
+<p><span style="font-size:20px">Nên 1 mẫu ruộng (hay 10 sào ruộng) cần gieo số kg thóc giống là:&nbsp;</span></p>
+
+<p><span style="font-size:20px">10 . 2 = 20 (kg thóc giống)</span></p>
+
+<p><span style="font-size:20px">Vậy để gieo trên 1 mẫu ruộng cần khoảng 20 kg thóc giống.</span></p>
+
+<p><span style="font-size:20px">b) Đổi 9 ha = 90 000 m<sup>2</sup>&nbsp;</span></p>
+
+<p><span style="font-size:20px">Ta có: 1 thước =&nbsp; 24m<sup>2</sup></span></p>
+
+<p><span style="font-size:20px">Do đó 9 ha ruộng thì bằng:&nbsp;</span></p>
+
+<p><span style="font-size:20px">90 000 : 24 = 3 750 (thước)</span></p>
+
+<p><span style="font-size:20px">Lại có: 1 sào = 15 thước</span></p>
+
+<p><span style="font-size:20px">Nên 9 ha ruộng (hay 3 750 thước ruộng) thì bằng:</span></p>
+
+<p><span style="font-size:20px">3 750 : 15 = 250 (sào)&nbsp;</span></p>
+
+<p><span style="font-size:20px">1 sào ruộng cần gieo khoảng 2 kg thóc giống</span></p>
+
+<p><span style="font-size:20px">Nên 9 ha ruộng (hay 250 sào ruộng) cần gieo số kg thóc giống là:&nbsp;</span></p>
+
+<p><span style="font-size:20px">250 . 2 = 500 (kg thóc giống)</span></p>
+
+<p><span style="font-size:20px">Vậy để gieo mạ trên 9 ha ruộng cần khoảng 500 kg thóc giống.&nbsp;</span></p>
+
+<p><strong><span style="font-size:20px">Bài 8&nbsp;trang 21 sgk toán 6/1 cánh diều</span></strong></p>
+
+<p><span style="font-size:20px">Dùng máy tính cầm tay ta tính được:</span></p>
+
+<p><span style="font-size:20px">a) 275 x 356 = 97 900;</span></p>
+
+<p><span style="font-size:20px">b) 14 904 : 207 = 72;</span></p>
+
+<p><span style="font-size:20px">c) 15 x 47 x 216 = 152 280.</span></p>
+
+<p>&nbsp;</p>
+
+<div style="border-radius:35px; border:2px dashed #e67e22; overflow-wrap:break-word; padding:8px">
+<p style="text-align:center"><span style="font-size:20px"><em><strong><span style="color:#000099">HỌC ONLINE CÙNG</span><span style="color:#000080"> </span><span style="color:#ff6633">GIÁO VIÊN TOP 5</span><span style="color:#000080"> </span><span style="color:#000099">TRƯỜNG ĐIỂM&nbsp;QUỐC GIA</span></strong></em></span></p>
+
+<p style="text-align:center"><em><span style="font-size:18px"><strong><span style="color:#000099">Khóa học online</span> <span style="color:#ff6600">ĐẦU TIÊN VÀ DUY NHẤT:</span></strong> <span style="color:#000080"><strong>&nbsp;</strong></span></span></em></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐&nbsp;Xây dựng lộ trình học cá nhân hóa, giúp con tăng 3 - 6 điểm chỉ sau 1 khóa học</em></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐ Học chắc - ôn kỹ, tăng khả năng&nbsp;đỗ vào các trường chuyên cấp 2, cấp 3&nbsp;</em></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐&nbsp;Chọn thầy cô, lớp, môn học theo mong muốn&nbsp;và thời gian biểu cá nhân&nbsp;</em></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐&nbsp;Tương tác trực tiếp hai chiều cùng thầy cô, hỗ trợ con 24/7</em></strong>&nbsp;<strong><em>&nbsp;</em></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐ Học lý thuyết đi đôi với&nbsp;thực hành, kết hợp chơi và học giúp con học hiệu quả&nbsp;</em></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐&nbsp;Công nghệ AI cảnh báo học tập tân tiến, giúp con tập trung học tập</em></strong></span></span></p>
+
+<p style="text-align:justify"><span style="font-size:16px"><span style="color:#000099"><strong><em>⭐ Tặng full bộ tài liệu độc quyền trong quá trình học tập được biên soạn bởi các thầy cô TOP 5 trường điểm quốc gia</em></strong></span></span></p>
+
+<p style="text-align:center"><span style="font-size:20px"><span style="color:#e74c3c"><strong><em>Trải nghiệm khóa học DUO hoàn toàn miễn phí ngay!!</em></strong></span></span><br />
+&nbsp;</p>
+
+<p style="text-align:center"><a href="https://vuihoc.to/SEO_giaovientop5bin" target="_blank"><img alt="" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/04/10/dc2c_bt.png" style="height:111px; width:300px" /></a></p>
+</div>
+
+<p>&nbsp;</p>
+
+<p><span style="font-size:20px">Trên đây là bài học về&nbsp;<strong><a href="https://vuihoc.vn/tin/thcs-cac-phep-tinh-trong-tap-hop-so-tu-nhien-toan-6-4339.html" target="_blank">Các phép tính trong tập hợp số tự nhiên toán 6</a></strong>&nbsp;, qua bài học này, các em đã hiểu sâu hơn về cách thực hiện các phép tính số tự nhiên đã được học trong các năm ở bậc tiểu học. Các phép tính trong tập hợp số tự nhiên là nền tảng quan trọng, các em cần thực hiện nhuẫn nhuyễn các phép tính để áp dụng giải các bài tập sau này. Để làm quen với chương trình toán 6, các em có thể tham khảo khóa học DUO của nhà trường VUIHOC, học online cùng các thầy cô và xây dựng lộ trình học cá nhân ngay từ sớm nhé!&nbsp;&nbsp;</span></p>
+
+<p><em><strong><span style="font-size:20px">&gt;&gt; Mời bạn tham khảo thêm:&nbsp;</span></strong></em></p>
+
+<ul>
+	<li><em><strong><a href="https://vuihoc.vn/tin/thcs-tap-hop-toan-6-chuong-trinh-moi-4337.html" target="_blank"><span style="font-size:20px">Tập hợp</span></a></strong></em></li>
+	<li><em><strong><a href="https://vuihoc.vn/tin/thcs-li-thuyet-tap-hop-so-tu-nhien-va-cach-ghi-so-tu-nhien-toan-6-4338.html" target="_blank"><span style="font-size:20px">Tập hợp số tự nhiên và cách ghi số tự nhiên</span></a></strong></em></li>
+</ul>                        </div>
+                     
+                                                        <a target="_blank" rel="nofollow" href="https://vuihoc.to/SEO_giaovientop5ap">
+                                    <img class="center-block" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/04/01/0edc_12-3-anhnt24-banner-web-2.png" alt="Banner after post bài viết tag lớp 6" style="max-width: 100%;">
+                                </a>
+                                                <div class="related-articles">
+                        <div class="related-title">
+                            Bài viết liên quan
+                        </div>
+                                                    <div class="news-block">
+                                <div class="org_row row">
+                                                                            <div class="col-xs-12">
+                                            <div class="news">
+                                                <span><i class="fas fa-chevron-right"></i></span>
+                                                <div class="article-title">
+                                                    <a href="/tin/mat-goc-toan-thcs-co-nen-dang-ky-khoa-hoc-online-5397.html">Mất gốc toán THCS có nên đăng ký khóa học online?</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                            <div class="col-xs-12">
+                                            <div class="news">
+                                                <span><i class="fas fa-chevron-right"></i></span>
+                                                <div class="article-title">
+                                                    <a href="/tin/5-luu-quan-trong-giup-viec-hoc-online-tai-nha-hieu-qua-hon-moi-ngay-5391.html">5 Lưu ý quan trọng giúp việc học online tại nhà hiệu quả hơn mỗi ngày</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                            <div class="col-xs-12">
+                                            <div class="news">
+                                                <span><i class="fas fa-chevron-right"></i></span>
+                                                <div class="article-title">
+                                                    <a href="/tin/lo-trnh-on-thi-vao-lop-10-mon-toan-tu-co-ban-den-nang-cao-5389.html">Lộ Trình Ôn Thi Vào Lớp 10 Môn Toán Từ Cơ Bản Đến Nâng Cao</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                            <div class="col-xs-12">
+                                            <div class="news">
+                                                <span><i class="fas fa-chevron-right"></i></span>
+                                                <div class="article-title">
+                                                    <a href="/tin/7-thay-doi-lon-cha-me-de-bo-qua-khi-con-vao-thcs-5380.html">7 thay đổi lớn cha mẹ dễ bỏ qua khi con vào THCS</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                                                    </div>
+                            </div>
+                                            </div>
+                        <div class="rating" id="rating_sec_vue" style="padding: 15px 0;">
+    <div class="star-rating">
+        <input id="star-5" v-model="score" type="radio" name="rating" value="5" v-on:change="submitRating">
+        <label for="star-5" v-bind:class="{'active' : score > 4 }" @click="checkRate($event)">
+            <i class="active fa fa-star" aria-hidden="true"></i>
+        </label>
+        <input id="star-4" v-model="score" type="radio" name="rating" value="4" v-on:change="submitRating">
+        <label for="star-4" v-bind:class="{'active' : score > 3 }" @click="checkRate($event)">
+            <i class="active fa fa-star" aria-hidden="true"></i>
+        </label>
+        <input id="star-3" v-model="score" type="radio" name="rating" value="3" v-on:change="submitRating">
+        <label for="star-3" v-bind:class="{'active' : score > 2 }" @click="checkRate($event)">
+            <i class="active fa fa-star" aria-hidden="true"></i>
+        </label>
+        <input id="star-2" v-model="score" type="radio" name="rating" value="2" v-on:change="submitRating">
+        <label for="star-2" v-bind:class="{'active' : score > 1 }" @click="checkRate($event)">
+            <i class="active fa fa-star" aria-hidden="true"></i>
+        </label>
+        <input id="star-1" v-model="score" type="radio" name="rating" value="1" v-on:change="submitRating">
+        <label for="star-1" v-bind:class="{'active' : score > 0 }" @click="checkRate($event)">
+            <i class="active fa fa-star" aria-hidden="true"></i>
+        </label>
+    </div>
+    <div class="rating-result">
+        <span class="average" v-text="average"></span> | <span class="number" v-text="count"></span> đánh giá
+    </div>
+</div>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org/",
+        "@type": "AggregateRating",
+        "name": "Các phép tính trong tập hợp số tự nhiên toán 6",
+        "ratingValue": 5,
+        "ratingCount": 1,
+        "bestRating": 5,
+        "worstRating": 0,
+        "itemReviewed": {
+            "@type": "CreativeWork"
+        }
+    }
+</script>
+                    </div>
+                    <!--<div id="comment-vue">-->
+                    <div>
+                                            </div>
+                    <!--<div class="fb-comments" data-numposts="5" data-width="100%" data-height="280"></div> disable fb comment-->
+                </div>
+                <div class="col-xs-4 right">
+                                                                                            <a target="_blank" rel="nofollow" href="https://vuihoc.vn/tin/thcs-ca-nhan-hoa-lo-trnh-on-thi-vao-lop-10-3904.html">
+                            <img class="center-block" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2024/08/06/4e71_vao-10-9-2B--282-29.png" alt="Banner side top bên phải lớp 6" style="max-width: 100%;">
+                        </a>
+                                        <div class="news-box">
+                        <div class="box-title">Bài khác</div>
+                        <ul class="nav nav-tabs">
+                            <li class="active">
+                                <a data-toggle="tab" href="#most-views" aria-expanded="true">Nhiều lượt xem</a>
+                            </li>
+                            <li class="">
+                                <a data-toggle="tab" href="#last-news" aria-expanded="false">Bài mới nhất</a>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div id="most-views" class="tab-pane fade active in">
+                                <ul class="news-list">
+                                                                            <li class="top-news">
+                                            <img class="img-responsive" alt="ĐÁP ÁN SỰ KIỆN "BITU PHIÊU LƯU KÝ" LỚP 2 - TUẦN 1 THÁNG 5" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2026/05/25/b67c_photo_2026-03-11_14-24-04.jpg">                                            <div class="article-title">
+                                                <a href="/tin/dap-an-su-kien-bitu-phieu-luu-k-lop-2-tuan-1-thang-5-5517.html">ĐÁP ÁN SỰ KIỆN "BITU PHIÊU LƯU KÝ" LỚP 2 - TUẦN 1 THÁNG 5</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/dap-an-su-kien-bitu-phieu-luu-k-lop-1-tuan-1-thang-5-5516.html">ĐÁP ÁN SỰ KIỆN "BITU PHIÊU LƯU KÝ" LỚP 1 - TUẦN 1 THÁNG 5</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/thu-thach-tiktok-vuihocstar-bat-chat-sao-khoe-diem-cao-5511.html">THỬ THÁCH TIKTOK VUIHOCSTAR: BẬT CHẤT SAO - KHOE ĐIỂM CAO</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/vuihoc-chnh-thuc-mo-cong-thi-thu-toan-vao-10-dot-3-5509.html">VUIHOC CHÍNH THỨC MỞ CỔNG THI THỬ TOÁN VÀO 10 - ĐỢT 3 (09/05 - 16/05/2026)</a>
+                                            </div>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                                                        <div id="last-news" class="tab-pane fade">
+                                <ul class="news-list">
+                                                                            <li class="top-news">
+                                            <img class="img-responsive" alt="5 lý do phụ huynh nên cho con học online tại Vuihoc" src="https://xcdn-cf.vuihoc.vn/upload/5c209fe6176b0/2026/06/07/3fdc_seo-vuihoc-thumb.png">                                            <div class="article-title">
+                                                <a href="/tin/5-l-do-phu-huynh-nen-cho-con-hoc-online-tai-vuihoc-5527.html">5 lý do phụ huynh nên cho con học online tại Vuihoc</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/10-hoat-dong-giup-khoi-ngh-he-tranh-xa-dien-thoai-5521.html">10 hoạt động giúp “khối nghỉ hè” tránh xa điện thoại</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/7-nguyen-tac-giup-con-ngh-he-nhung-khong-quen-viec-hoc-5520.html">7 nguyên tắc giúp con nghỉ hè nhưng không quên việc học</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/hoc-online-co-giup-hoc-sinh-giam-ap-luc-hoc-them-va-hoc-hieu-qua-hon-5519.html">Học online có giúp học sinh giảm áp lực học thêm và học hiệu quả hơn?</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                                                                        <div class="article-title">
+                                                <a href="/tin/dap-an-su-kien-bitu-phieu-luu-k-lop-3-tuan-1-thang-5-5518.html">ĐÁP ÁN SỰ KIỆN "BITU PHIÊU LƯU KÝ" LỚP 3 - TUẦN 1 THÁNG 5</a>
+                                            </div>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                                                    </div>
+                    </div>
+                    <div class="news-box">
+                        <div class="box-title">Danh mục học tập</div>
+                        <div class="tab-content">
+                            <div id="most-view" class="tab-pane fade active in">
+                                <ul class="news-list">
+                                                                            <li class="top-news">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-1-8.html">Lớp 1</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-2-7.html">Lớp 2</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-3-5.html">Lớp 3</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-4-11.html">Lớp 4</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-5-13.html">Lớp 5</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-6-16.html">Lớp 6</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-7-1.html">Lớp 7</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-8-2.html">Lớp 8</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-9-3.html">Lớp 9</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-10-4.html">Lớp 10</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-11-17.html">Lớp 11</a>
+                                            </div>
+                                        </li>
+                                                                            <li class="">
+                                            <div class="article-title"><i class="fa fa-book" aria-hidden="true"></i>
+                                            <a class="title_tag" href="/tag/lop-12-15.html">Lớp 12</a>
+                                            </div>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="banner" id="banner_show_image" data-tag-slug="lop-6">
+                        <img class="img-responsive" style="cursor: pointer;" @click="toLinkImageUrl(imageLink)" :src="imageUrl" alt="Banner tin tức">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://sp.zalo.me/plugins/sdk.js"></script>
+<!-- Go to www.addthis.com/dashboard to customize your tools -->
+<script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-508f74d845f52692"></script>
+<div class="modal fade modal-custom" id="modalPasCourseAdvice" tabindex="-1" role="dialog"
+     aria-labelledby="modalAskForDeviceLabel" aria-hidden="true">
+    <div class="modal-content">
+        <section class="request_counselling">
+            <div class="title">Điền thông tin để học thử
+                <span id="" v-on:click="hideModal()" class="cancel"><svg width="27" height="27" viewBox="0 0 27 27" fill="none"
+                                                                         xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M4.19933 4.19886C9.40647 -1.00827 17.8484 -1.00827 23.0555 4.19886C28.2626 9.406 28.2626 17.8479 23.0555 23.055C17.8484 28.2622 9.40647 28.2622 4.19933 23.055C-1.0078 17.8479 -1.0078 9.406 4.19933 4.19886ZM8.91338 8.91291C8.74251 9.08379 8.6393 9.31076 8.62284 9.55185C8.60637 9.79294 8.67776 10.0318 8.82381 10.2244L8.91338 10.3271L12.2132 13.627L8.91338 16.9268C8.73428 17.106 8.62988 17.3465 8.62128 17.5997C8.61268 17.8529 8.70051 18.1 8.86704 18.2909C9.03357 18.4819 9.26637 18.6025 9.51841 18.6284C9.77044 18.6543 10.0229 18.5836 10.2248 18.4306L10.3276 18.341L13.6274 15.0412L16.9273 18.341C17.1065 18.5201 17.347 18.6245 17.6002 18.6331C17.8534 18.6417 18.1005 18.5539 18.2914 18.3873C18.4824 18.2208 18.603 17.988 18.6289 17.736C18.6548 17.4839 18.5841 17.2315 18.431 17.0296L18.3415 16.9268L15.0416 13.627L18.3415 10.3271C18.5206 10.1479 18.625 9.9074 18.6336 9.65418C18.6422 9.40096 18.5543 9.15392 18.3878 8.96297C18.2213 8.77201 17.9885 8.65139 17.7364 8.62548C17.4844 8.59956 17.2319 8.67028 17.03 8.82334L16.9273 8.91291L13.6274 12.2127L10.3276 8.91291C10.1401 8.72537 9.8857 8.62001 9.62048 8.62001C9.35527 8.62001 9.10091 8.72537 8.91338 8.91291Z"
+                                fill="#A0A3BD" />
+                        </svg>
+                    </span>
+            </div>
+            <form action="" class="form_request" id="courseAdvice" v-on:submit.prevent="onSubmit"  autocomplete="off">
+                <div class="group_input">
+                        <span class="icon">  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11.829 11.5609C13.4172 11.5609 14.7924 10.9913 15.9163 9.86735C17.0398 8.74364 17.6096 7.3687 17.6096 5.78026C17.6096 4.19238 17.04 2.81726 15.9161 1.69317C14.7922 0.56964 13.4171 0 11.829 0C10.2405 0 8.8656 0.56964 7.74188 1.69336C6.61816 2.81707 6.04834 4.19219 6.04834 5.78026C6.04834 7.3687 6.61816 8.74382 7.74188 9.86754C8.86597 10.9911 10.2411 11.5609 11.829 11.5609V11.5609ZM8.73651 2.6878C9.59875 1.82556 10.6102 1.40643 11.829 1.40643C13.0475 1.40643 14.0592 1.82556 14.9216 2.6878C15.7839 3.55023 16.2032 4.56188 16.2032 5.78026C16.2032 6.99901 15.7839 8.01048 14.9216 8.87291C14.0592 9.73533 13.0475 10.1545 11.829 10.1545C10.6106 10.1545 9.59912 9.73515 8.73651 8.87291C7.87408 8.01067 7.45477 6.99901 7.45477 5.78026C7.45477 4.56188 7.87408 3.55023 8.73651 2.6878Z" fill="#4E4B66"/>
+                <path d="M21.9435 18.4548C21.9111 17.9872 21.8456 17.477 21.7491 16.9383C21.6517 16.3956 21.5262 15.8826 21.3761 15.4136C21.2208 14.9289 21.0101 14.4503 20.7491 13.9916C20.4787 13.5156 20.1608 13.101 19.8041 12.7599C19.4312 12.403 18.9745 12.1161 18.4464 11.9068C17.9202 11.6986 17.337 11.5931 16.7131 11.5931C16.4681 11.5931 16.2312 11.6937 15.7736 11.9916C15.492 12.1752 15.1626 12.3876 14.7949 12.6226C14.4805 12.8229 14.0546 13.0106 13.5286 13.1805C13.0153 13.3466 12.4942 13.4308 11.9797 13.4308C11.4655 13.4308 10.9444 13.3466 10.4308 13.1805C9.90527 13.0107 9.47919 12.8231 9.16534 12.6227C8.80115 12.39 8.47156 12.1776 8.18573 11.9914C7.72852 11.6935 7.49158 11.593 7.24658 11.593C6.62256 11.593 6.03955 11.6986 5.51349 11.907C4.98578 12.1159 4.52893 12.4028 4.15558 12.7601C3.79889 13.1014 3.48102 13.5157 3.21075 13.9916C2.9502 14.4503 2.73926 14.9288 2.58398 15.4138C2.43402 15.8827 2.30859 16.3956 2.21118 16.9383C2.1145 17.4763 2.04913 17.9866 2.01672 18.4554C1.98486 18.9137 1.96875 19.3907 1.96875 19.8726C1.96875 21.1254 2.367 22.1396 3.15234 22.8876C3.92798 23.6257 4.9541 24 6.20233 24H17.7585C19.0063 24 20.0325 23.6257 20.8083 22.8876C21.5938 22.1402 21.9921 21.1256 21.9921 19.8724C21.9919 19.3888 21.9756 18.9119 21.9435 18.4548V18.4548ZM19.8386 21.8686C19.326 22.3564 18.6456 22.5935 17.7583 22.5935H6.20233C5.31482 22.5935 4.6344 22.3564 4.12207 21.8688C3.61945 21.3904 3.37518 20.7372 3.37518 19.8726C3.37518 19.4229 3.39001 18.9789 3.41968 18.5526C3.44861 18.1344 3.50775 17.675 3.59546 17.1868C3.68207 16.7047 3.7923 16.2522 3.9234 15.8426C4.04919 15.4499 4.22076 15.061 4.43353 14.6863C4.6366 14.3293 4.87024 14.0229 5.12805 13.7761C5.3692 13.5452 5.67316 13.3563 6.03131 13.2145C6.36255 13.0834 6.7348 13.0117 7.13892 13.0009C7.18817 13.027 7.27588 13.077 7.41797 13.1697C7.70709 13.3581 8.04034 13.5731 8.40875 13.8083C8.82404 14.0731 9.35907 14.3123 9.99829 14.5186C10.6518 14.7299 11.3183 14.8372 11.9799 14.8372C12.6414 14.8372 13.3081 14.7299 13.9612 14.5188C14.601 14.3121 15.1359 14.0731 15.5517 13.808C15.9287 13.567 16.2526 13.3583 16.5417 13.1697C16.6838 13.0772 16.7715 13.027 16.8208 13.0009C17.2251 13.0117 17.5974 13.0834 17.9288 13.2145C18.2867 13.3563 18.5907 13.5454 18.8318 13.7761C19.0897 14.0228 19.3233 14.3291 19.5264 14.6865C19.7393 15.061 19.9111 15.4501 20.0367 15.8425C20.168 16.2526 20.2784 16.7049 20.3648 17.1866C20.4523 17.6757 20.5117 18.1353 20.5406 18.5528V18.5531C20.5704 18.9778 20.5854 19.4216 20.5856 19.8726C20.5854 20.7374 20.3412 21.3904 19.8386 21.8686V21.8686Z" fill="#4E4B66"/>
+                </svg></span>
+
+
+                    <input type="text" v-on:keyup="keymonitor()" placeholder="Họ và tên" v-model="pas_contact.pas_name" id="pasFormName" name="pas_name">
+                    <span v-if="errors.pas_name" class="errors">{{errors.pas_name}}</span>
+                </div>
+                <div class="group_input">
+                        <span class="icon"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#4E4B66"
+                                                 class="bi bi-telephone" viewBox="0 0 16 16">
+                                <path
+                                    d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                            </svg></span>
+
+                    <input class="phone-number" type="text" v-on:keyup="keymonitor()" placeholder="Nhập số điện thoại" v-model="pas_contact.pas_phone" id="pasFormPhone" name="pas_phone">
+                    <span v-if="errors.pas_phone" class="errors">{{errors.pas_phone}}</span>
+                </div>
+
+                <label >Chọn môn học</label>
+                <div class="subject_select" style="display: flex;justify-content: space-between;">
+                    <div v-for="subject in list_subjects">
+                        <input type="checkbox" v-model="pas_contact.pas_mon" :value="subject"/>
+                        <label>{{subject}}</label>
+                    </div>
+                </div>
+                <div class="note">
+                    (*) Bằng việc đăng ký bạn đồng ý để vuihoc liên hệ tư vấn
+                </div>
+                <!--<button type="submit" v-bind:disabled="disable">Đăng kí học thử</button>-->
+                <button id="btn.trialform" type="submit">Đăng kí ngay để học giỏi!</button>
+            </form>
+        </section>
+
+    </div>
+</div>
+<style>
+    #section__new {
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+    #table__of__contents{
+        position: fixed;
+        left: 100px;
+        top: 100px;
+        display: none;
+    }
+    #table__of__contents .__table {
+        border: 2px solid black;
+        padding: 10px;
+        background: #f4f4f4;
+        width: 250px;
+    }
+    #table__of__contents .__table .__table_title{
+        font-size: 24px;
+        font-weight: bold;
+        padding: 4px;
+        position: relative;
+    }
+    #table__of__contents .__table .__table_title span {
+        cursor: pointer;
+        padding: 4px;
+        font-weight: bold;
+        position: absolute;
+        top: -15px;
+        right: 0;
+    }
+    #table__of__contents .__table .__table_section{
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    #table__of__contents .__table .child{
+        font-size: 15px;
+        cursor: pointer;
+        padding-left: 10px;
+    }
+    #table__of__contents .__table .child div {
+        padding: 4px;
+    }
+    #table__of__contents .__btn {
+        justify-content: end;
+        display: flex;
+        width: 250px;
+        cursor: pointer;
+    }
+    #table__of__contents .__btn  i {
+        font-size: 40px;
+        background: #f4f4f4;
+        padding: 4px;
+        border: 2px solid black;
+    }
+    .active__tab {
+        background: orange;
+        border-radius: 4px;
+    }
+    .section__table_of_contents {
+        background: #f3f3f3;
+        padding: 10px;
+        border: 2px solid black;
+    }
+    .section__table_of_contents .head__section{
+        display: flex;
+        align-items: center;
+        position: relative;
+        cursor: pointer;
+    }
+    .section__table_of_contents .head__section .fa-list-ol {
+        font-size: 24px;
+        margin-right: 8px;
+    }
+    .section__table_of_contents .head__section .fa-chevron-down,
+    .section__table_of_contents .head__section .fa-chevron-right {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+    }
+    .section__table_of_contents .head__section span {
+        font-size: 19px;
+        font-weight: bold;
+    }
+    .body__section .one__section {
+        padding-left: 20px;
+        padding-top: 10px;
+    }
+    .one__section .one__section--title {
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .one__section .list__of__section{
+        padding-left: 10px;
+    }
+    .one__section .list__of__section div {
+        cursor: pointer;
+        line-height: 30px;
+        font-size: 16px;
+    }
+    .one__section .one__section--title:hover,
+    .one__section .list__of__section div:hover {
+        color: blue;
+        text-decoration: underline;
+    }
+    @media only screen and (max-width: 1800px) {
+        
+        #table__of__contents{
+            left: 20px;
+        }
+        #table__of__contents .__btn {
+            justify-content: start;
+        }
+    }
+    #modal-login {
+        background : rgba(0, 0, 0, 0.5) !important;
+    }
+</style>
+    <div class="container-fluid navigation" id="layout_navigation">
+    <div class="container">
+        <div class="row">
+            <div class="row org_row">
+                <div class="col-md-6">
+                    <div class="fn-title">CHĂM SÓC KHÁCH HÀNG</div>
+                    <div class="row org_row">
+                        <div class="col-md-6">
+                            <p class="text-left"><a href="/ho-tro"><b>Trung tâm Trợ giúp</b></a></p>
+                            <p class="text-left"><span class="gray">Email:</span> <a
+                                        href="mailto:hotro@vuihoc.vn">hotro@vuihoc.vn</a>
+                            </p>
+                            <p class="text-left"><span class="gray">Đường dây nóng:</span> <a
+                                        href="tel:0987810990">0987810990</a>
+                            </p>
+                        </div>
+                        <div class="col-md-6">
+                            <p class="text-left"><a href="/ho-tro/q/cac-hinh-thuc-thanh-toan-27">Hình thức Thanh toán</a>
+                            </p>
+                            <p class="text-left"><a href="/ho-tro/q/chinh-sach-doi-tra-khoa-hoc-20">Vận chuyển - Trả hàng & Hoàn tiền</a>
+                            </p>
+                            <p class="text-left">
+                                <a href="/ho-tro/q/chinh-sach-bao-ve-thong-tin-khach-hang-28">
+                                    Chính sách bảo vệ thông tin khách hàng
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="fn-title">VỀ VUIHOC</div>
+                    <p class="text-left"><a href="/gioi-thieu.html">Giới thiệu về Vuihoc</a></p>
+                    <p class="text-left"><a href="/lien-he.html"><i class="fa fa-building-o"></i>Liên hệ với Chúng tôi </a>
+                    </p>
+                    <p class="text-left"><a href="/tuyen-dung">Tuyển dụng</a></p>
+                    <p class="text-left"><a href="/sitemap.html">Sơ đồ trang web </a></p>
+                    <p class="text-left hidden"><a href="/#">Tuyển dụng </a></p>
+                    <p class="text-left hidden"><a href="/ho-tro/q/chinh-sach-bao-ve-thong-tin-khach-hang-28">Chính sách bảo vệ thông tin khách hàng</a></p>
+                </div>
+                <div class="col-md-3">
+                    <div class="fn-title">SÂN CHƠI</div>
+                    <p class="text-left"><a href="/tin">Bảng tin trường học</a></p>
+                    <p class="text-left"><a href="/do-vui">Thử tài đố vui</a></p>
+                    <p class="text-left"><a href="/hoi-dap">Hỏi bài & Chữa bài</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<footer id="layout_footer" class="container-fluid homeFooter"
+        style="background: url(https://xcdn-cf.vuihoc.vn/theme/vuihoc/imgs/footer_img_svg.png);background-position: 0 bottom;background-repeat: no-repeat;background-size: 100%;min-height: 465px;">
+    <div class="container">
+        <div class="row fix-margin-right--30">
+            <div class="col-sm-6 left">
+                <div class="fn-title">
+                    <img alt="Logo vuihoc.vn" class="img-responsive footer-logo"
+                         src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/vuihoc_logo_footer.png"/>
+                </div>
+                VUIHOC tự hào là nền tảng giáo dục tin cậy hàng đầu Việt Nam. Với sứ mệnh đem cơ hội tiếp cận bình đẳng các chương trình giáo dục chất lượng cao, chi phí hợp lý tới học sinh trên mọi miền Tổ quốc, VUIHOC không ngừng đổi mới để mang đến những giải pháp học tập hiện đại, sinh động và cá nhân hóa. Nhờ ứng dụng công nghệ tiên tiến cùng phương pháp học tập hiệu quả, VUIHOC giúp học sinh tiếp thu kiến thức một cách dễ dàng, hứng thú và đạt kết quả nổi bật trong hành trình chinh phục tri thức. <br/> <br/><b>CÔNG TY CỔ PHẦN VH EDTECH<b/><br/>Địa chỉ: Tầng 1, Toà nhà Rivera Park , số 69 Vũ Trọng Phụng, Phường Thanh Xuân Trung, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam.<br/>Mã số thuế: 0109906427<br/>Ngày cấp: 16/02/2022 - Nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội<br/>Email: hotro@vuihoc.vn<br/>Điện thoại: 0987810990<br/>Website: Vuihoc.vn <br />Người chịu trách nghiệm nội dung: Nguyễn Thị Thương - Thạc sỹ Vật Lý Đại học Sư phạm Hà Nội            </div>
+            <div class="col-sm-6 right">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="head_title">
+                            <div class="fn-title">TẢI ỨNG DỤNG</div>
+                        </div>
+                        <a href="https://apps.apple.com/app/apple-store/id1532853682?pt=122065283&ct=smartbanner&mt=8" target="_blank">
+                            <img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/dowload_appstore.png" class="icon_dowload_app" alt="dowload app vuihoc in Appstore">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=vn.vuihoc&referrer=utm_source%3Dheadermobile%26utm_medium%3Dsmartbanner%26utm_term%3Dvuihoc" target="_blank">
+                            <img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/dowload_playstore.png" class="icon_dowload_app" alt="dowload app vuihoc in Playstore">
+                        </a>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="head_title">
+                            <div class="fn-title">KẾT NỐI</div>
+                        </div>
+                        <a href="https://www.facebook.com/vuihocvietnam">
+                            <img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/fb.svg" alt="Facebook VuiHoc.vn">
+                        </a>
+                        <a href="https://www.youtube.com/channel/UCxuJ3zHf_Mjt-GFRScKiqPw">
+                            <img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/youtube.svg" alt="Youtube Vuihoc.vn">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="clearfix"></div>
+            <div class="bct">
+                <a rel="nofollow" href="http://online.gov.vn/Home/WebDetails/110645"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/bct.png" alt="Đã thông báo bộ công thương"></a>
+            </div>
+            <br/>
+        </div>
+    </div>
+</footer>
+
+<!-- Zalo -->
+ 
+<div class="fabs-stack" aria-label="Liên hệ nhanh">
+  <!-- Zalo -->
+  <a
+    class="fabs fabs--zalo"
+    data-oaid="2437823039179244586"
+    href="https://zalo.me/2437823039179244586"
+    data-welcome-message="VUIHOC rất vui khi được hỗ trợ bạn!"
+    data-autopopup="0"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat Zalo Vuihoc"
+  >
+    <img
+      src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/icon-zalo.svg"
+      alt="Icon-Zalo"
+    />
+    <span class="fabs__tooltip">Chat Zalo Vuihoc</span>
+  </a>
+
+  <!-- Phone -->
+  <a class="fabs fabs--phone" href="tel:0987810990" aria-label="Gọi điện">
+    <img
+      src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/icon-phone.svg"
+      alt="Icon-Zalo"
+    />
+    <span class="fabs__tooltip">Hotline: 0987810990</span>
+  </a>
+</div>
+
+<a href="tel:0987810990" style="display: none !important;" class="coccoc-alo-phone coccoc-alo-green coccoc-alo-show">
+    <div class="coccoc-alo-ph-circle"></div>
+    <div class="coccoc-alo-ph-img-circle"></div>
+    <span class="num__phone">Hotline: 0987810990</span>
+</a>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://vuihoc.vn/#organization",
+        "url": "https://vuihoc.vn",
+        "logo": "https://xcdn-cf.vuihoc.vn/theme/vuihoc/imgs/vuihoc_logo_final.png",
+        "name": "VUIHOC.VN",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+84987810990",
+            "contactType": "Customer service"
+        }
+    }
+</script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Vuihoc.vn",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://xcdn-cf.vuihoc.vn/theme/vuihoc/imgs/vuihoc_logo_final.png"
+        },
+        "telephone": "0987810990",
+        "url": "https://vuihoc.vn",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Toà nhà Rivera Park, 69 Vũ Trọng Phụng, Thanh Xuân Trung, Thanh Xuân, Hà Nội",
+            "addressLocality": "Thanh Xuân",
+            "postalCode": "100000",
+            "addressRegion": "Hà Nội",
+            "addressCountry": "VN"
+        },
+        "priceRange": "590000",
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                ],
+                "opens": "08:15",
+                "closes": "17:30"
+            }
+        ]
+    }
+</script>
+
+<script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nguyễn Thị Thương",
+    "jobTitle": "Thạc sĩ Vật Lý",
+    "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "Đại học Sư phạm Hà Nội"
+    },
+    "worksFor": {
+        "@type": "Organization",
+        "name": "Vuihoc.vn",
+        "url": "https://vuihoc.vn"
+    },
+    "description": "Người chịu trách nhiệm nội dung tại Vuihoc.vn"
+    }
+</script>
+<script>
+    const ANNOUNCEMENT_CONFIG_URL = 'https://public-announcement.vuihoc.vn/web/config.json';
+    const WIDGET_LMS_API_URL = 'https://widget-lms.vuihoc.vn/api';
+</script>
+<!-- Thông báo khẩn cấp -->
+<div id="emergency-notification-box" class="__footer" v-cloak>
+    <!-- Hiển thị iframe trong modal nếu có URL -->
+    <div v-if="iframeUrl && showIframePopup" class="emergency-notification-overlay" @click.self="closePopup">
+        <div class="emergency-notification-container emergency-notification-iframe-container">
+            <button class="emergency-notification-close" @click="closePopup" aria-label="Đóng">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17.2929 18.7071C17.6834 19.0976 18.3166 19.0976 18.7071 18.7071C19.0976 18.3166 19.0976 17.6834 18.7071 17.2929L13.4142 12L18.7071 6.70711C19.0976 6.31658 19.0976 5.68342 18.7071 5.29289C18.3166 4.90237 17.6834 4.90237 17.2929 5.29289L12 10.5858L6.70711 5.29289C6.31658 4.90237 5.68342 4.90237 5.29289 5.29289C4.90237 5.68342 4.90237 6.31658 5.29289 6.70711L10.5858 12L5.29289 17.2929C4.90237 17.6834 4.90237 18.3166 5.29289 18.7071C5.68342 19.0976 6.31658 19.0976 6.70711 18.7071L12 13.4142L17.2929 18.7071Z" fill="#C7C7CC"/>
+                </svg>
+            </button>
+            <div class="emergency-notification-content">
+                <iframe :src="iframeUrl" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+    <script>
+    const RECAPTCHA_SITE_KEY_V2 = '6Lfy6PIqAAAAAMVhcA-kVbTY5nhWM69MfdHeZyBl';
+</script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<!-- ./ Form input emal-->
+<div class="modal fade" id="modal-email-reset" tabindex="-1" role="dialog" aria-labelledby="emailReset" aria-hidden="true">
+    <div id="recaptcha-container" class="forgot_password d-flex">
+        <div class="download_app">
+    <div class="download_app-title"><span class="d-block">đăng ký tài khoản</span> TRÊN WEBSITE HOẶC APP VUIHOC.VN ĐỂ ĐƯỢC
+        <span class="d-block text-right">học thử miễn phí</span>
+    </div>
+    <img class="iphonex position-absolute" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/bg_form1.png" alt="">
+    <img class="bg_circle position-absolute" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/bg_iphonex.png" alt="">
+    <a href="https://apps.apple.com/app/apple-store/id1532853682?pt=122065283&ct=smartbanner&mt=8" target="_blank" class="link_app position-absolute"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/appstore.png" alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=vn.vuihoc&referrer=utm_source%3Dheadermobile%26utm_medium%3Dsmartbanner%26utm_term%3Dvuihoc" target="_blank" class="link_gg position-absolute"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/ggplay.png" alt=""></a>
+</div>
+        <form class="resetPassword-form" id="emailResetForm" method="post" v-on:submit.prevent="sendEmail">
+            <div class="content_top text-center">
+                <p style="font-size:28px;font-weight: bold;">Khôi phục mật khẩu</p>
+                <div>Nhập số điện thoại hoặc email của bạn để khôi phục mật khẩu của bạn</div>
+            </div>
+            <div class="group_input position-relative">
+                <span class="position-absolute">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#4E4B66" class="bi bi-telephone" viewBox="0 0 16 16">
+                        <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"></path>
+                    </svg>
+                </span>
+                <input type="text" v-model="email" name="email" placeholder="Nhập số điện thoại hoặc email của bạn" :class="errors.email ? 'border-red-input' : ''"/>
+                <span v-if="!errors['email']" class="text_top position-absolute">Nhập số điện thoại hoặc email</span>
+                <div class="help-block has-error">{{ errors['email'] }}</div>
+            </div>
+            <input type="hidden" id="csrf_token" name="csrf_token" v-model="csrf_token">
+            <button 
+                class="g-recaptcha" 
+                :data-sitekey="RECAPTCHA_SITE_KEY_V2" 
+                data-callback='submitWithRecaptcha'
+                data-action='submit'>gửi mã khôi phục</button>
+        </form>
+    </div>
+</div>
+    <div class="modal fade modal-custom" id="modalMessageBox" tabindex="-1" role="dialog" aria-labelledby="modalMessageBoxLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="formPanel">
+                    <div class="formTitle">
+                        <button data-dismiss="modal" class="close"><i class="fas fa-times-circle"></i></button>
+                    </div>
+                    <div class="formContent text-center">
+                        <div class="row">
+                            <div class="col-xs-8 col-xs-offset-2">
+                                <div class="img-outer text-center" style="width: 80%">
+                                    <img alt="Mèo bitu rất vui" v-if="type === 'success2'" class="img-responsive" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/cat/Rat_vui_sm.png"/>
+                                    <img alt="Mèo bitu vui" v-if="type === 'success'" class="img-responsive" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/cat/Vui.png"/>
+                                    <img alt="Mèo bitu buồn" v-if="type === 'warning'" class="img-responsive" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/cat/Buon.png"/>
+                                    <img alt="Mèo bitu rất buồn" v-if="type === 'error'" class="img-responsive" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/cat/Rat_buon.png"/>
+                                    <img alt="Mèo bitu nhảy múa" v-if="type === 'cheer'" class="img-responsive" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/cat/Nhay_mua_2.png"/>
+                                    <img alt="Mèo bitu nhảy múa" v-if="type === 'notify'" class="img-responsive" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/cat/Nhay_mua_2.png"/>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="message-content" v-html="message" style="font-size: 18px;font-weight: bold;color: #000;margin-top: 15px;"></p>
+                        <br/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    <div class="modal fade modal-custom" id="modalCourseAdvice" tabindex="-1" role="dialog"
+     aria-labelledby="modalAskForDeviceLabel" aria-hidden="true">
+        <div class="modal-content">
+            <section id="request_counselling_v2" class="request_counselling">
+                <span id="" v-on:click="hideModal()" class="cancel">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M16.694 7.30602C17.102 7.71405 17.102 8.37559 16.694 8.78361L13.4783 11.9993L16.694 15.2164C17.102 15.6244 17.102 16.286 16.694 16.694C16.286 17.102 15.6244 17.102 15.2164 16.694L12.0007 13.4769L8.78361 16.694C8.37559 17.102 7.71405 17.102 7.30602 16.694C6.89799 16.286 6.89799 15.6244 7.30602 15.2164L10.5231 11.9993L7.30602 8.78361C6.89799 8.37559 6.89799 7.71405 7.30602 7.30602C7.71405 6.89799 8.37559 6.89799 8.78361 7.30602L12.0007 10.5217L15.2164 7.30602C15.6244 6.89799 16.286 6.89799 16.694 7.30602Z" fill="#7E84A3"/>
+                    </svg>
+                </span>
+                <img style="margin-bottom: 18px;" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/tu-van-img.png" alt="" class="tu-van-img">
+                <div class="title">Yêu cầu tư vấn
+                </div>
+                <form action="" class="form_request" id="courseAdvice" v-on:submit.prevent="onSubmit"  autocomplete="off">
+                    <div class="group_input">
+                        <span class="icon">  
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="#AEAEB2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z" stroke="#AEAEB2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+
+
+                        <input :class="{'input--error': errors.children_name}" type="text" v-on:keyup="keymonitor()" placeholder="Họ và tên" v-model="contact.children_name" id="signupFormChildName" name="children_name">
+                        <span v-if="errors.children_name" class="errors">{{errors.children_name}}</span>
+                    </div>
+                    <div class="group_input">
+                        <span class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M21.9994 16.9201V19.9201C22.0006 20.1986 21.9435 20.4743 21.832 20.7294C21.7204 20.9846 21.5567 21.2137 21.3515 21.402C21.1463 21.5902 20.904 21.7336 20.6402 21.8228C20.3764 21.912 20.0968 21.9452 19.8194 21.9201C16.7423 21.5857 13.7864 20.5342 11.1894 18.8501C8.77327 17.3148 6.72478 15.2663 5.18945 12.8501C3.49942 10.2413 2.44769 7.27109 2.11944 4.1801C2.09446 3.90356 2.12732 3.62486 2.21595 3.36172C2.30457 3.09859 2.44702 2.85679 2.63421 2.65172C2.82141 2.44665 3.04925 2.28281 3.30324 2.17062C3.55722 2.05843 3.83179 2.00036 4.10945 2.0001H7.10945C7.59475 1.99532 8.06524 2.16718 8.43321 2.48363C8.80118 2.80008 9.04152 3.23954 9.10944 3.7201C9.23607 4.68016 9.47089 5.62282 9.80945 6.5301C9.94399 6.88802 9.97311 7.27701 9.89335 7.65098C9.8136 8.02494 9.62831 8.36821 9.35944 8.6401L8.08945 9.9101C9.513 12.4136 11.5859 14.4865 14.0894 15.9101L15.3594 14.6401C15.6313 14.3712 15.9746 14.1859 16.3486 14.1062C16.7225 14.0264 17.1115 14.0556 17.4694 14.1901C18.3767 14.5286 19.3194 14.7635 20.2794 14.8901C20.7652 14.9586 21.2088 15.2033 21.526 15.5776C21.8431 15.9519 22.0116 16.4297 21.9994 16.9201Z" stroke="#AEAEB2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+
+                        <input class="phone-number" :class="{'input--error': errors.phone}" type="text" v-on:keyup="keymonitor()" placeholder="Nhập số điện thoại" v-model="contact.phone" id="signupFormMobile" name="phone">
+                        <span v-if="errors.phone" class="errors">{{errors.phone}}</span>
+                    </div>
+                    <div class="group_input">
+                        <span class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M8 12C7.44772 12 7 12.4477 7 13C7 13.5523 7.44772 14 8 14H16C16.5523 14 17 13.5523 17 13C17 12.4477 16.5523 12 16 12H8Z" fill="#AEAEB2"/>
+                            <path d="M7 17C7 16.4477 7.44772 16 8 16H12C12.5523 16 13 16.4477 13 17C13 17.5523 12.5523 18 12 18H8C7.44772 18 7 17.5523 7 17Z" fill="#AEAEB2"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M8 3C8 2.44772 7.55228 2 7 2C6.44772 2 6 2.44772 6 3V4.10002C3.71776 4.56329 2 6.58104 2 9V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V9C22 6.58104 20.2822 4.56329 18 4.10002V3C18 2.44772 17.5523 2 17 2C16.4477 2 16 2.44772 16 3V4H8V3ZM20 10H4V17C4 18.6569 5.34315 20 7 20H17C18.6569 20 20 18.6569 20 17V10ZM4.17071 8C4.58254 6.83481 5.69378 6 7 6H17C18.3062 6 19.4175 6.83481 19.8293 8H4.17071Z" fill="#AEAEB2"/>
+                            </svg>
+                        </span>
+
+
+                        <select v-model="contact.children_yob" id="signupFormBirthyear" name="child_yob" :class="{'input--error': errors.children_yob}"
+                                placeholder="Năm sinh" style="background-color: white;">
+                                <option v-for="year in 19" v-bind:value="year + 2000"
+                                        :selected="year + 2000 == 2019">{{year+2000}}
+                                </option>
+                        </select>
+                        <span class="icon_arrow_down">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect width="20" height="20" fill="white"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M3.53462 6.95784C3.83414 6.6084 4.36022 6.56793 4.70966 6.86745L10.0007 11.4026L15.2917 6.86745C15.6411 6.56793 16.1672 6.6084 16.4667 6.95784C16.7662 7.30727 16.7258 7.83336 16.3763 8.13288L10.543 13.1329C10.2309 13.4004 9.77041 13.4004 9.45834 13.1329L3.62501 8.13288C3.27557 7.83336 3.2351 7.30727 3.53462 6.95784Z" fill="#AEAEB2"/>
+                            </svg>
+                        </span>
+                        <span v-if="errors.children_yob" class="errors">{{errors.children_yob}}</span>
+                    </div>
+
+
+                    <div class="group_input">
+                        <span class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M5 2C4.44772 2 4 2.44772 4 3C4 3.55228 4.44772 4 5 4H6V5.29187C6 7.33639 7.24475 9.17493 9.14305 9.93425L11.6286 10.9285C11.867 11.0238 12.133 11.0238 12.3714 10.9285L14.857 9.93425C16.7552 9.17494 18 7.33639 18 5.29187V4H19C19.5523 4 20 3.55228 20 3C20 2.44772 19.5523 2 19 2H5ZM8 4V5.29187C8 6.51858 8.74685 7.62171 9.88583 8.0773L12 8.92297L14.1142 8.0773C15.2531 7.62171 16 6.51858 16 5.29187V4H8Z" fill="#AEAEB2"/>
+                            <path d="M12.951 11.691C12.8172 11.279 12.4332 11 12 11C11.5668 11 11.1828 11.279 11.0489 11.691L10.1509 14.4549H7.2447C6.81147 14.4549 6.42751 14.7339 6.29364 15.1459C6.15977 15.5579 6.30642 16.0093 6.65691 16.2639L9.00805 17.9721L8.11 20.7361C7.97612 21.1481 8.12278 21.5995 8.47327 21.8541C8.82376 22.1087 9.29835 22.1087 9.64884 21.8541L12 20.1459L14.3511 21.8541C14.7016 22.1087 15.1762 22.1087 15.5267 21.8541C15.8772 21.5995 16.0238 21.1481 15.89 20.7361L14.9919 17.9721L17.343 16.2639C17.6935 16.0093 17.8402 15.5579 17.7063 15.1459C17.5724 14.7339 17.1885 14.4549 16.7553 14.4549H13.8491L12.951 11.691Z" fill="#AEAEB2"/>
+                            </svg>
+                        </span>
+
+                        <input :class="{'input--error': errors.children_ability}" type="text" v-on:keyup="keymonitor()" placeholder="Học lực" v-model="contact.children_ability" id="signupFormChildAbility" name="child_ability">
+                        <span v-if="errors.children_ability" class="errors">{{errors.children_ability}}</span>
+                    </div>
+                    <div class="note">
+                        (*) Bằng việc đăng ký bạn đồng ý để vuihoc liên hệ tư vấn
+                    </div>
+                    <button type="submit" v-bind:disabled="disable">Em muốn học thử miễn phí</button>
+                </form>
+            </section>
+  
+    </div>
+</div>
+
+<style>
+    #request_counselling_v2 {
+        border-radius: 8px;
+        padding: 24px;
+    }
+    #request_counselling_v2 div.title {
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 600;
+        color: var(--General-100, #131523);
+        text-transform: unset;
+    }
+    #request_counselling_v2 span.cancel {
+        position: absolute;
+        right: 24px;
+        top: 24px;
+    }
+    #request_counselling_v2 .form_request .group_input {
+        position: relative;
+        margin-bottom: 24px;
+    }
+    #request_counselling_v2 .form_request .group_input input, #request_counselling_v2 .form_request .group_input select {
+        border-radius: 4px;
+        border: 1px solid var(--devider, rgba(0, 0, 0, 0.12));
+        height: 48px;
+        padding: 8px 16px;
+        padding-left: 50px;
+
+        color: var(--text-secondary, rgba(0, 0, 0, 0.60));
+        /* Label/Large */
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 20px; /* 142.857% */
+    }
+    #request_counselling_v2 .form_request .group_input .input--error, #request_counselling_v2 .form_request .group_input .input--error {
+        border: 1px solid #FF3B30;
+    }
+    #request_counselling_v2 .form_request .group_input>span.icon {
+        left: 16px;
+        top: 12px;
+    }
+    #request_counselling_v2 .icon_arrow_down {
+        position: absolute;
+        right: 16px;
+        top: 15px;
+    }
+    #request_counselling_v2 .form_request .group_input span.errors {
+        color: var(--Alert-Light-Error, #FF3B30);
+        font-size: 14px;
+        font-weight: 600;
+        display: block;
+        margin-top: 2px;
+        margin-left: 0;
+        position: absolute;
+    }
+    #request_counselling_v2 .form_request div.note {
+        color: var(--Alert-Light-Error, #FF3B30);
+        text-align: center;
+        font-feature-settings: 'case' on;
+
+        /* Body1/Regular */
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 150%; /* 24px */
+    }
+    #request_counselling_v2 .form_request button {
+        display: flex;
+        height: 48px;
+        padding: 8px 24px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        border-radius: var(--borderRadius, 4px);
+        background: var(--Primary-Orange-100, #FF6609);
+
+        width: auto;
+        margin: auto;
+        text-transform: unset;
+
+        color: var(--Accessible-Light-White, #FFF);
+        font-feature-settings: 'case' on;
+
+        /* Body1/Bold */
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 150%; /* 24px */
+
+    }
+</style>    <div id="floatingKeyboard" v-if="isActive && !isForceClose" v-bind:class="mode" v-cloak>
+    <div v-if="mode == 'simple'" class="floatingKeyboardInner text-center">
+        <button class="btn btn-sm"
+                v-for="button in simpleButtons"
+                v-bind:style="'color:' + button.color + ';background-color:' + button.bgColor 
+                        + (button.width ? (';width:' + button.width) : '' )"
+                v-on:click="pressButton(button.id)"
+                v-html="button.text">
+        </button>
+
+        <button v-on:click="pressLowerUpperCase()" title="Chuyển hoa thường" class="btn btn-sm" style="color: #FFF; background-color: #2098ff; width: 60px;">
+            Aa
+        </button>
+        <button v-on:click="switchMode()" title="Chuyển bàn phím" class="btn btn-sm" style="color: #FFF; background-color: #2098ff; width: 60px;">
+            <i class="fas fa-keyboard"></i>
+        </button>
+        <button v-on:click="pressDelete()" title="Xóa từng chữ" class="btn btn-sm" style="color: #FFF; background-color: #ff5620; width: 60px;"><small>Xóa</small></button>
+        <button v-on:click="pressClose()" title="Đóng bàn phím" class="btn btn-sm" style="color: #FFF; background-color: #ff5620; width: 60px;"><small>Ẩn</small></button>
+        <button v-on:click="pressForceClose()" title="Đóng hẳn bàn phím" class="btn btn-sm" style="color: #FFF; background-color: #707070;"><small>Tắt</small></button>
+    </div>
+    <div v-if="mode == 'advanced'" class="floatingKeyboardInner text-center">
+        <span class="floating-kb-btn-parent" v-for="button in advancedButtons">
+            <button class="btn btn-sm"
+                    v-bind:style="'color:' + button.color + ';background-color:' + button.bgColor
+                            + (button.width ? (';width:' + button.width) : '' )"
+                    v-on:click="pressButton(button.id)"
+                    v-html="button.text">
+            </button>
+            <span class="floating-kb-btn-children" v-if="button.children">
+                <button class="btn btn-sm"
+                        v-bind:style="'color:' + button.color + ';background-color:' + button.bgColor
+                            + (button.width ? (';width:' + button.width) : '' )"
+                        v-on:click="pressButton(button.id)"
+                        v-html="button.text">
+                </button>
+                <button class="btn btn-sm"
+                        v-for="childButton in button.children"
+                        v-bind:style="'color:' + childButton.color + ';background-color:' + childButton.bgColor
+                + (childButton.width ? (';width:' + childButton.width) : '' )"
+                        v-on:click="pressButton(childButton.id)"
+                        v-html="childButton.text">
+                </button>
+            </span>
+        </span>
+
+        <button v-on:click="pressLowerUpperCase()" title="Chuyển hoa thường" class="btn btn-sm" style="color: #FFF; background-color: #2098ff; width: 60px;">
+            Aa
+        </button>
+        <button v-on:click="switchMode()" title="Chuyển bàn phím" class="btn btn-sm" style="color: #FFF; background-color: #2098ff; width: 60px;">
+            <i class="far fa-keyboard"></i>
+        </button>
+        <button v-on:click="pressDelete()" title="Xóa từng chữ" class="btn btn-sm" style="color: #FFF; background-color: #ff5620; width: 60px;"><small>Xóa</small></button>
+        <button v-on:click="pressClose()" title="Đóng bàn phím" class="btn btn-sm" style="color: #FFF; background-color: #ff5620; width: 60px;"><small>Ẩn</small></button>
+        <button v-on:click="pressForceClose()" title="Đóng hẳn bàn phím" class="btn btn-sm" style="color: #FFF; background-color: #707070;"><small>Tắt</small></button>
+    </div>
+</div>
+
+    <div id="soundEffectBox" class="invisible-elm">
+    <audio controls ref="oopEffectElm">
+      <source src="https://static-xx.vuihoc.vn/audio/oop.ogg" type="audio/ogg">
+      <source src="https://static-xx.vuihoc.vn/audio/oop.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+    </audio>
+    <audio controls ref="yeahEffectElm">
+      <source src="https://static-xx.vuihoc.vn/audio/yeah.ogg" type="audio/ogg">
+      <source src="https://static-xx.vuihoc.vn/audio/yeah.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+    </audio>
+    <audio controls ref="tinkEffectElm">
+      <source src="https://static-xx.vuihoc.vn/audio/tink.ogg" type="audio/ogg">
+      <source src="https://static-xx.vuihoc.vn/audio/tink.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+    </audio>
+    <audio controls ref="completeEffectElm">
+      <source src="https://static-xx.vuihoc.vn/audio/complete.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+    </audio>
+</div>        <!-- include_once __DIR__ . '/../tpl/chon-cap-modal.php';  -->
+    <!-- <php include_once __DIR__ . '/../tpl/gradeModal.php';?> -->
+    <div v-if="!isK12" class="modal fade modal-custom" id="choiceGrade" tabindex="-1" role="dialog"
+     aria-labelledby="modalAskForDeviceLabel" aria-hidden="true" data-keyboard="false" data-backdrop="static">
+    <div class="modal-dialog d-flex align-items-center justify-content-center h-full">
+        <div class="choiceGrade__content">
+            <div class="choiceGrade__title">
+                Chọn chương trình học
+                <svg @click="closeChoiceGrade()" width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15.625 13.5781C16.0469 14.0469 16.0469 14.75 15.625 15.1719C15.1562 15.6406 14.4531 15.6406 14.0312 15.1719L8.5 9.59375L2.92188 15.1719C2.45312 15.6406 1.75 15.6406 1.32812 15.1719C0.859375 14.75 0.859375 14.0469 1.32812 13.5781L6.90625 8L1.32812 2.42188C0.859375 1.95312 0.859375 1.25 1.32812 0.828125C1.75 0.359375 2.45312 0.359375 2.875 0.828125L8.5 6.45312L14.0781 0.875C14.5 0.40625 15.2031 0.40625 15.625 0.875C16.0938 1.29688 16.0938 2 15.625 2.46875L10.0469 8L15.625 13.5781Z" fill="#A0A0A0"/>
+                </svg>
+            </div>
+            <div class="choiceGrade__grades choiceGrade__grades--desktop">
+                <div class="grades__title">Chọn lớp học</div>
+                <div class="grades_cap">
+                    <div class="one__grade" v-for="(grade,index) in beforePrimary" :key="index" :class="grade.id == grade_current ? 'active' : ''" @click="choiceGrade(grade.id,$event)">
+                        <img :src="ASSET_CDN + grade.image" alt="img">
+                        <span> Tiền lớp 1</span>
+                        <svg v-if="grade.id == grade_current" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                    <div class="one__grade" v-for="(grade,index) in primary" :key="index" :class="grade.id == grade_current ? 'active' : ''" @click="choiceGrade(grade.id,$event)">
+                        <img :src="ASSET_CDN + grade.image" alt="img">
+                        <span> Lớp {{grade.id}}</span>
+                        <svg v-if="grade.id == grade_current" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                    <div class="one__grade" v-for="(grade,index) in secondary" :key="index" :class="grade.id == grade_current ? 'active' : ''" @click="choiceGrade(grade.id,$event)">
+                        <img :src="ASSET_CDN + grade.image" alt="img">
+                        <span> Lớp {{grade.id}}</span>
+                        <svg v-if="grade.id == grade_current" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                    <div class="one__grade" v-for="(grade,index) in high" :key="index" :class="grade.id == grade_current ? 'active' : ''" @click="choiceGrade(grade.id,$event)">
+                        <img :src="ASSET_CDN + grade.image" alt="img">
+                        <span> Lớp {{grade.id}}</span>
+                        <svg v-if="grade.id == grade_current" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                </div>
+                <!--               <div class="grades_cap">-->
+                <!--                    -->
+                <!--               </div>-->
+                <!--               <div class="grades_cap">-->
+                <!--                    -->
+                <!--               </div>-->
+            </div>
+            <div class="choiceGrade__grades choiceGrade__grades--mobile">
+                <div class="grades__title">Chọn lớp học</div>
+                <div class="grades_cap">
+                    <div class="one__grade" v-for="(grade,index) in beforePrimary" :key="index" :class="grade.id == grade_current ? 'active' : ''" @click="choiceGrade(grade.id,$event)">
+                        <img :src="'/assets/imgs/duo/'+grade.id+'.png'" alt="img">
+                        <span> Tiền lớp 1</span>
+                        <svg v-if="grade.id == grade_current" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                    <div class="one__grade" v-for="(grade,index) in 12" :key="index" :class="grade == grade_current ? 'active' : ''" @click="choiceGrade(grade,$event)">
+                        <img :src="'/assets/imgs/duo/'+grade+'.png'" alt="img">
+                        <span> Lớp {{grade}}</span>
+                        <svg v-if="grade == grade_current" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="choiceGrade__curriculums"  v-if="listBookForGrade.length > 1">
+                <div class="curriculums__title">Chọn giáo trình</div>
+                <div class="curriculums">
+                    <div class="curriculum" v-for="(book,index) in listBookForGrade" :key="index" :class="bookId_current == book.book_id ? 'active' : ''" @click="choiceCurriculum(book.book_id,$event)">
+                        {{book.book_name}}
+                        <svg v-if="bookId_current == book.book_id" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.6875 1.3125C15.0938 1.6875 15.0938 2.34375 14.6875 2.71875L6.6875 10.7188C6.3125 11.125 5.65625 11.125 5.28125 10.7188L1.28125 6.71875C0.875 6.34375 0.875 5.6875 1.28125 5.3125C1.65625 4.90625 2.3125 4.90625 2.6875 5.3125L5.96875 8.59375L13.2812 1.3125C13.6562 0.90625 14.3125 0.90625 14.6875 1.3125Z" fill="#0D9F2D"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="curriculums__error" v-if="curriculums_error"><i>Hãy chọn giáo trình học</i></div>
+            </div>
+            <div class="btn__submit" @click="redirect()">Xác nhận</div>
+        </div>
+    </div>
+</div>                    <!-- Begin modal Login -->
+
+<div class="modal _fade" id="modal-login" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="login-form-new d-flex">
+        <!-- left content -->
+        <div class="download_app">
+    <div class="download_app-title"><span class="d-block">đăng ký tài khoản</span> TRÊN WEBSITE HOẶC APP VUIHOC.VN ĐỂ ĐƯỢC
+        <span class="d-block text-right">học thử miễn phí</span>
+    </div>
+    <img class="iphonex position-absolute" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/bg_form1.png" alt="">
+    <img class="bg_circle position-absolute" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/bg_iphonex.png" alt="">
+    <a href="https://apps.apple.com/app/apple-store/id1532853682?pt=122065283&ct=smartbanner&mt=8" target="_blank" class="link_app position-absolute"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/appstore.png" alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=vn.vuihoc&referrer=utm_source%3Dheadermobile%26utm_medium%3Dsmartbanner%26utm_term%3Dvuihoc" target="_blank" class="link_gg position-absolute"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/ggplay.png" alt=""></a>
+</div>
+        <form v-on:submit.prevent="onSubmit" action="" id="loginForm" class="form_register" autocomplete="off">
+            <div class="content_top d-flex">
+                <h3>đăng nhập</h3>
+                <div class="text-right">
+                    <span>Bạn chưa có tài khoản ?</span>
+                    <span class="to_register color_orange" v-on:click.stop="goToSignup()">Đăng ký ngay</span>
+                </div>
+            </div>
+            <div class="group_input position-relative">
+                <span class="position-absolute">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#4E4B66" class="bi bi-telephone" viewBox="0 0 16 16">
+                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                        </svg>
+                    </span>
+                <input type="text" placeholder="Email/Số điện thoại" name="email" autofocus id="loginFormEmail">
+                <span class="text_top position-absolute">Nhập số điện thoại</span>
+            </div>
+            <div class="group_input position-relative">
+                <span class="position-absolute">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M16.9229 10.1998C16.5089 10.1998 16.1729 9.86377 16.1729 9.44977V7.30277C16.1729 5.20677 14.4679 3.50177 12.3719 3.50177H12.3559C11.3429 3.50177 10.3939 3.89177 9.67688 4.60277C8.95488 5.31677 8.55588 6.26977 8.55188 7.28577V9.44977C8.55188 9.86377 8.21588 10.1998 7.80188 10.1998C7.38788 10.1998 7.05188 9.86377 7.05188 9.44977V7.30277C7.05788 5.86277 7.61488 4.53377 8.61988 3.53777C9.62588 2.54077 10.9539 1.96377 12.3749 2.00177C15.2949 2.00177 17.6729 4.37977 17.6729 7.30277V9.44977C17.6729 9.86377 17.3369 10.1998 16.9229 10.1998Z" fill="#4E4B66"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8.542 10.1289C6.864 10.1289 5.5 11.4929 5.5 13.1709V17.4599C5.5 19.1379 6.864 20.5019 8.542 20.5019H16.183C17.86 20.5019 19.225 19.1379 19.225 17.4599V13.1709C19.225 11.4929 17.86 10.1289 16.183 10.1289H8.542ZM16.183 22.0019H8.542C6.037 22.0019 4 19.9649 4 17.4599V13.1709C4 10.6659 6.037 8.62891 8.542 8.62891H16.183C18.688 8.62891 20.725 10.6659 20.725 13.1709V17.4599C20.725 19.9649 18.688 22.0019 16.183 22.0019Z" fill="#4E4B66"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.3623 17.1751C11.9483 17.1751 11.6123 16.8391 11.6123 16.4251V14.2041C11.6123 13.7901 11.9483 13.4541 12.3623 13.4541C12.7763 13.4541 13.1123 13.7901 13.1123 14.2041V16.4251C13.1123 16.8391 12.7763 17.1751 12.3623 17.1751Z" fill="#4E4B66"/>
+                </svg>
+                </span>
+                <input type="password" placeholder="Mật khẩu" name="password" v-model="password" id="loginFormPassword">
+                <span class="text_top position-absolute">Nhập mật khẩu</span>
+                <span class="position-absolute icon_right" v-on:click="viewPass()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" :class="!icon_pass_eye ? '': 'd-none'" class="bi bi-eye" viewBox="0 0 16 16">
+                        <path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13.133 13.133 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.133 13.133 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755C11.879 11.332 10.119 12.5 8 12.5c-2.12 0-3.879-1.168-5.168-2.457A13.134 13.134 0 0 1 1.172 8z"></path>
+                        <path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM4.5 8a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z"></path>
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" :class="!icon_pass_eye ? 'd-none': ''" class="bi bi-eye-slash" viewBox="0 0 16 16">
+                        <path d="M13.359 11.238C15.06 9.72 16 8 16 8s-3-5.5-8-5.5a7.028 7.028 0 0 0-2.79.588l.77.771A5.944 5.944 0 0 1 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.134 13.134 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755-.165.165-.337.328-.517.486l.708.709z"></path>
+                        <path d="M11.297 9.176a3.5 3.5 0 0 0-4.474-4.474l.823.823a2.5 2.5 0 0 1 2.829 2.829l.822.822zm-2.943 1.299.822.822a3.5 3.5 0 0 1-4.474-4.474l.823.823a2.5 2.5 0 0 0 2.829 2.829z"></path>
+                        <path d="M3.35 5.47c-.18.16-.353.322-.518.487A13.134 13.134 0 0 0 1.172 8l.195.288c.335.48.83 1.12 1.465 1.755C4.121 11.332 5.881 12.5 8 12.5c.716 0 1.39-.133 2.02-.36l.77.772A7.029 7.029 0 0 1 8 13.5C3 13.5 0 8 0 8s.939-1.721 2.641-3.238l.708.709zm10.296 8.884-12-12 .708-.708 12 12-.708.708z"></path>
+                    </svg>
+                </span>
+                <input type="hidden" id="csrf_token_login" name="csrf_token" value="">
+                <div v-if="error" class="help-block has-error" id="">{{error}}</div>
+            </div>
+            <div v-if="message" id="loginAlert" class="alert alert-success" style="margin-top:10px;font-size: 15px"><i class="fas fa-check-circle"></i> {{message}}</div>
+                        <div class="content_top d-flex float-right">
+                <div class="text-right">
+                    <span class="to_register" style="cursor:pointer;" v-on:click.stop="goToResetpassword()">Quên mật khẩu?</span>
+                </div>
+            </div>
+            <button class="loginBtn">đăng nhập</button>
+        </form>
+    </div>
+</div>
+<!-- End modal Login -->
+        <!-- Begin modalSignup -->
+<div class="modal _fade" id="modalSignup" tabindex="-1" role="dialog" aria-labelledby="signupModalLabel" aria-hidden="true">
+    <div class="register d-flex">
+        <div class="download_app">
+    <div class="download_app-title"><span class="d-block">đăng ký tài khoản</span> TRÊN WEBSITE HOẶC APP VUIHOC.VN ĐỂ ĐƯỢC
+        <span class="d-block text-right">học thử miễn phí</span>
+    </div>
+    <img class="iphonex position-absolute" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/bg_form1.png" alt="">
+    <img class="bg_circle position-absolute" src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/bg_iphonex.png" alt="">
+    <a href="https://apps.apple.com/app/apple-store/id1532853682?pt=122065283&ct=smartbanner&mt=8" target="_blank" class="link_app position-absolute"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/appstore.png" alt=""></a>
+    <a href="https://play.google.com/store/apps/details?id=vn.vuihoc&referrer=utm_source%3Dheadermobile%26utm_medium%3Dsmartbanner%26utm_term%3Dvuihoc" target="_blank" class="link_gg position-absolute"><img src="https://static-xx.vuihoc.vn/theme/vuihoc/imgs/login_new/ggplay.png" alt=""></a>
+</div>
+        <form action="" class="form_register" id="signupForm" v-on:submit.prevent="onSubmit" autocomplete="off">
+            <div class="content_top d-flex">
+                <h3>đăng ký</h3>
+                <div class="text-right">
+                    <span>Bạn đã có tài khoản ?</span>
+                    <span class="to_login color_orange" v-on:click.stop="goToLogin()">Đăng nhập ngay</span>
+                </div>
+            </div>
+            <div class="group_input position-relative">
+                <span class="position-absolute">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11.829 11.5609C13.4172 11.5609 14.7924 10.9913 15.9163 9.86735C17.0398 8.74364 17.6096 7.3687 17.6096 5.78026C17.6096 4.19238 17.04 2.81726 15.9161 1.69317C14.7922 0.56964 13.4171 0 11.829 0C10.2405 0 8.8656 0.56964 7.74188 1.69336C6.61816 2.81707 6.04834 4.19219 6.04834 5.78026C6.04834 7.3687 6.61816 8.74382 7.74188 9.86754C8.86597 10.9911 10.2411 11.5609 11.829 11.5609V11.5609ZM8.73651 2.6878C9.59875 1.82556 10.6102 1.40643 11.829 1.40643C13.0475 1.40643 14.0592 1.82556 14.9216 2.6878C15.7839 3.55023 16.2032 4.56188 16.2032 5.78026C16.2032 6.99901 15.7839 8.01048 14.9216 8.87291C14.0592 9.73533 13.0475 10.1545 11.829 10.1545C10.6106 10.1545 9.59912 9.73515 8.73651 8.87291C7.87408 8.01067 7.45477 6.99901 7.45477 5.78026C7.45477 4.56188 7.87408 3.55023 8.73651 2.6878Z" fill="#4E4B66"/>
+                <path d="M21.9435 18.4548C21.9111 17.9872 21.8456 17.477 21.7491 16.9383C21.6517 16.3956 21.5262 15.8826 21.3761 15.4136C21.2208 14.9289 21.0101 14.4503 20.7491 13.9916C20.4787 13.5156 20.1608 13.101 19.8041 12.7599C19.4312 12.403 18.9745 12.1161 18.4464 11.9068C17.9202 11.6986 17.337 11.5931 16.7131 11.5931C16.4681 11.5931 16.2312 11.6937 15.7736 11.9916C15.492 12.1752 15.1626 12.3876 14.7949 12.6226C14.4805 12.8229 14.0546 13.0106 13.5286 13.1805C13.0153 13.3466 12.4942 13.4308 11.9797 13.4308C11.4655 13.4308 10.9444 13.3466 10.4308 13.1805C9.90527 13.0107 9.47919 12.8231 9.16534 12.6227C8.80115 12.39 8.47156 12.1776 8.18573 11.9914C7.72852 11.6935 7.49158 11.593 7.24658 11.593C6.62256 11.593 6.03955 11.6986 5.51349 11.907C4.98578 12.1159 4.52893 12.4028 4.15558 12.7601C3.79889 13.1014 3.48102 13.5157 3.21075 13.9916C2.9502 14.4503 2.73926 14.9288 2.58398 15.4138C2.43402 15.8827 2.30859 16.3956 2.21118 16.9383C2.1145 17.4763 2.04913 17.9866 2.01672 18.4554C1.98486 18.9137 1.96875 19.3907 1.96875 19.8726C1.96875 21.1254 2.367 22.1396 3.15234 22.8876C3.92798 23.6257 4.9541 24 6.20233 24H17.7585C19.0063 24 20.0325 23.6257 20.8083 22.8876C21.5938 22.1402 21.9921 21.1256 21.9921 19.8724C21.9919 19.3888 21.9756 18.9119 21.9435 18.4548V18.4548ZM19.8386 21.8686C19.326 22.3564 18.6456 22.5935 17.7583 22.5935H6.20233C5.31482 22.5935 4.6344 22.3564 4.12207 21.8688C3.61945 21.3904 3.37518 20.7372 3.37518 19.8726C3.37518 19.4229 3.39001 18.9789 3.41968 18.5526C3.44861 18.1344 3.50775 17.675 3.59546 17.1868C3.68207 16.7047 3.7923 16.2522 3.9234 15.8426C4.04919 15.4499 4.22076 15.061 4.43353 14.6863C4.6366 14.3293 4.87024 14.0229 5.12805 13.7761C5.3692 13.5452 5.67316 13.3563 6.03131 13.2145C6.36255 13.0834 6.7348 13.0117 7.13892 13.0009C7.18817 13.027 7.27588 13.077 7.41797 13.1697C7.70709 13.3581 8.04034 13.5731 8.40875 13.8083C8.82404 14.0731 9.35907 14.3123 9.99829 14.5186C10.6518 14.7299 11.3183 14.8372 11.9799 14.8372C12.6414 14.8372 13.3081 14.7299 13.9612 14.5188C14.601 14.3121 15.1359 14.0731 15.5517 13.808C15.9287 13.567 16.2526 13.3583 16.5417 13.1697C16.6838 13.0772 16.7715 13.027 16.8208 13.0009C17.2251 13.0117 17.5974 13.0834 17.9288 13.2145C18.2867 13.3563 18.5907 13.5454 18.8318 13.7761C19.0897 14.0228 19.3233 14.3291 19.5264 14.6865C19.7393 15.061 19.9111 15.4501 20.0367 15.8425C20.168 16.2526 20.2784 16.7049 20.3648 17.1866C20.4523 17.6757 20.5117 18.1353 20.5406 18.5528V18.5531C20.5704 18.9778 20.5854 19.4216 20.5856 19.8726C20.5854 20.7374 20.3412 21.3904 19.8386 21.8686V21.8686Z" fill="#4E4B66"/>
+                </svg>
+
+                </span>
+                <input type="text" v-on:keyup="keymonitor()" placeholder="Họ và tên" id="signupFormName" name="name" :class="errors.name ? 'border-red-input' : ''">
+                <span v-if="!errors.name" class="errors position-absolute">Họ và tên</span>
+                <div v-if="errors.name" class="help-block has-error" id="error_name">{{errors.name}}</div>
+            </div>
+            <div class="group_input position-relative">
+                <span class="position-absolute">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#4E4B66" class="bi bi-telephone" viewBox="0 0 16 16">
+                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                        </svg>
+                    </span>
+                <input type="number" v-on:keyup="keymonitor()" placeholder="Số điện thoại" id="signupFormEmail" name="email" :class="errors.email ? 'border-red-input' : ''">
+                <span v-if="!errors.email" class="errors position-absolute">Nhập số điện thoại</span>
+                <div v-if="errors.email" class="help-block has-error" id="error_phone">{{errors.email}}</div>
+            </div>
+            <div class="group_input position-relative">
+                <span class="position-absolute">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.9229 10.1998C16.5089 10.1998 16.1729 9.86377 16.1729 9.44977V7.30277C16.1729 5.20677 14.4679 3.50177 12.3719 3.50177H12.3559C11.3429 3.50177 10.3939 3.89177 9.67688 4.60277C8.95488 5.31677 8.55588 6.26977 8.55188 7.28577V9.44977C8.55188 9.86377 8.21588 10.1998 7.80188 10.1998C7.38788 10.1998 7.05188 9.86377 7.05188 9.44977V7.30277C7.05788 5.86277 7.61488 4.53377 8.61988 3.53777C9.62588 2.54077 10.9539 1.96377 12.3749 2.00177C15.2949 2.00177 17.6729 4.37977 17.6729 7.30277V9.44977C17.6729 9.86377 17.3369 10.1998 16.9229 10.1998Z" fill="#4E4B66"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.542 10.1289C6.864 10.1289 5.5 11.4929 5.5 13.1709V17.4599C5.5 19.1379 6.864 20.5019 8.542 20.5019H16.183C17.86 20.5019 19.225 19.1379 19.225 17.4599V13.1709C19.225 11.4929 17.86 10.1289 16.183 10.1289H8.542ZM16.183 22.0019H8.542C6.037 22.0019 4 19.9649 4 17.4599V13.1709C4 10.6659 6.037 8.62891 8.542 8.62891H16.183C18.688 8.62891 20.725 10.6659 20.725 13.1709V17.4599C20.725 19.9649 18.688 22.0019 16.183 22.0019Z" fill="#4E4B66"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12.3623 17.1751C11.9483 17.1751 11.6123 16.8391 11.6123 16.4251V14.2041C11.6123 13.7901 11.9483 13.4541 12.3623 13.4541C12.7763 13.4541 13.1123 13.7901 13.1123 14.2041V16.4251C13.1123 16.8391 12.7763 17.1751 12.3623 17.1751Z" fill="#4E4B66"/>
+                    </svg>
+                </span>
+                <input type="password" v-on:keyup="keymonitor()" placeholder="Nhập mật khẩu" id="signupFormPassword" name="password" :class="errors.password ? 'border-red-input' : ''">
+                <span v-if="!errors.password" class="errors position-absolute">Nhập mật khẩu</span>
+                <span class="position-absolute icon_right" v-on:click="viewPass('#signupFormPassword')">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" :class="!icon_pass_eye ? '': 'd-none'" class="bi bi-eye" viewBox="0 0 16 16">
+                        <path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13.133 13.133 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.133 13.133 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755C11.879 11.332 10.119 12.5 8 12.5c-2.12 0-3.879-1.168-5.168-2.457A13.134 13.134 0 0 1 1.172 8z"></path>
+                        <path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM4.5 8a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z"></path>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" :class="!icon_pass_eye ? 'd-none': ''" class="bi bi-eye-slash" viewBox="0 0 16 16">
+                        <path d="M13.359 11.238C15.06 9.72 16 8 16 8s-3-5.5-8-5.5a7.028 7.028 0 0 0-2.79.588l.77.771A5.944 5.944 0 0 1 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.134 13.134 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755-.165.165-.337.328-.517.486l.708.709z"></path>
+                        <path d="M11.297 9.176a3.5 3.5 0 0 0-4.474-4.474l.823.823a2.5 2.5 0 0 1 2.829 2.829l.822.822zm-2.943 1.299.822.822a3.5 3.5 0 0 1-4.474-4.474l.823.823a2.5 2.5 0 0 0 2.829 2.829z"></path>
+                        <path d="M3.35 5.47c-.18.16-.353.322-.518.487A13.134 13.134 0 0 0 1.172 8l.195.288c.335.48.83 1.12 1.465 1.755C4.121 11.332 5.881 12.5 8 12.5c.716 0 1.39-.133 2.02-.36l.77.772A7.029 7.029 0 0 1 8 13.5C3 13.5 0 8 0 8s.939-1.721 2.641-3.238l.708.709zm10.296 8.884-12-12 .708-.708 12 12-.708.708z"></path>
+                    </svg>
+                </span>
+                <div v-if="errors.password" class="help-block has-error" id="error_password_res">{{errors.password}}</div>
+            </div>
+            <div class="group_input position-relative ">
+                <span class="position-absolute">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.9229 10.1998C16.5089 10.1998 16.1729 9.86377 16.1729 9.44977V7.30277C16.1729 5.20677 14.4679 3.50177 12.3719 3.50177H12.3559C11.3429 3.50177 10.3939 3.89177 9.67688 4.60277C8.95488 5.31677 8.55588 6.26977 8.55188 7.28577V9.44977C8.55188 9.86377 8.21588 10.1998 7.80188 10.1998C7.38788 10.1998 7.05188 9.86377 7.05188 9.44977V7.30277C7.05788 5.86277 7.61488 4.53377 8.61988 3.53777C9.62588 2.54077 10.9539 1.96377 12.3749 2.00177C15.2949 2.00177 17.6729 4.37977 17.6729 7.30277V9.44977C17.6729 9.86377 17.3369 10.1998 16.9229 10.1998Z" fill="#4E4B66"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.542 10.1289C6.864 10.1289 5.5 11.4929 5.5 13.1709V17.4599C5.5 19.1379 6.864 20.5019 8.542 20.5019H16.183C17.86 20.5019 19.225 19.1379 19.225 17.4599V13.1709C19.225 11.4929 17.86 10.1289 16.183 10.1289H8.542ZM16.183 22.0019H8.542C6.037 22.0019 4 19.9649 4 17.4599V13.1709C4 10.6659 6.037 8.62891 8.542 8.62891H16.183C18.688 8.62891 20.725 10.6659 20.725 13.1709V17.4599C20.725 19.9649 18.688 22.0019 16.183 22.0019Z" fill="#4E4B66"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12.3623 17.1751C11.9483 17.1751 11.6123 16.8391 11.6123 16.4251V14.2041C11.6123 13.7901 11.9483 13.4541 12.3623 13.4541C12.7763 13.4541 13.1123 13.7901 13.1123 14.2041V16.4251C13.1123 16.8391 12.7763 17.1751 12.3623 17.1751Z" fill="#4E4B66"/>
+                    </svg>
+                </span>
+                <input type="password" v-on:keyup="keymonitor()" placeholder="Nhập lại mật khẩu" id="signupFormRepass" name="repass" :class="errors.repass ? 'border-red-input' : ''">
+                <span v-if="!errors.repass" class="errors position-absolute">Nhập lại mật khẩu</span>
+                <span class="position-absolute icon_right" v-on:click="viewRePass('#signupFormRepass')">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" :class="!icon_repass_eye ? '': 'd-none'" class="bi bi-eye" viewBox="0 0 16 16">
+                        <path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13.133 13.133 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.133 13.133 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755C11.879 11.332 10.119 12.5 8 12.5c-2.12 0-3.879-1.168-5.168-2.457A13.134 13.134 0 0 1 1.172 8z"></path>
+                        <path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM4.5 8a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z"></path>
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" :class="!icon_repass_eye ? 'd-none': ''" class="bi bi-eye-slash" viewBox="0 0 16 16">
+                        <path d="M13.359 11.238C15.06 9.72 16 8 16 8s-3-5.5-8-5.5a7.028 7.028 0 0 0-2.79.588l.77.771A5.944 5.944 0 0 1 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.134 13.134 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755-.165.165-.337.328-.517.486l.708.709z"></path>
+                        <path d="M11.297 9.176a3.5 3.5 0 0 0-4.474-4.474l.823.823a2.5 2.5 0 0 1 2.829 2.829l.822.822zm-2.943 1.299.822.822a3.5 3.5 0 0 1-4.474-4.474l.823.823a2.5 2.5 0 0 0 2.829 2.829z"></path>
+                        <path d="M3.35 5.47c-.18.16-.353.322-.518.487A13.134 13.134 0 0 0 1.172 8l.195.288c.335.48.83 1.12 1.465 1.755C4.121 11.332 5.881 12.5 8 12.5c.716 0 1.39-.133 2.02-.36l.77.772A7.029 7.029 0 0 1 8 13.5C3 13.5 0 8 0 8s.939-1.721 2.641-3.238l.708.709zm10.296 8.884-12-12 .708-.708 12 12-.708.708z"></path>
+                    </svg>
+                </span>
+                <div v-if="errors.repass" class="help-block has-error" id="error_repass">{{errors.repass}}</div>
+            </div>
+            <div class="group_input d-flex align-items-center mt-3 mb-0">
+                <input type="checkbox" id="signupFormAgree" name="agree">
+                <label for="signupFormAgree" class="mb-0 ml-1" style="padding-top:9px;margin-left: 5px;">Tôi đã đọc và đồng ý với <a target="_blank" href="/ho-tro/q/chinh-sach-bao-mat-28"><span style="color: #00abff">Điều khoản sử dụng</span></a>
+                </label>
+            </div>
+            <input type="hidden" id="csrf_token_signup" name="csrf_token" value="">
+          
+            <span class="color_orange ml-4">(*)</span>
+            <span>Bằng việc đăng ký bạn đồng ý để vuihoc liên hệ tư vấn</span>
+            <div v-if="errors.agree" class="help-block has-error">{{errors.agree}}</div>
+            <button>đăng ký</button>
+        </form>
+    </div>
+</div>
+<div class="modal _fade" id="alertError" tabindex="-1" role="dialog" aria-labelledby="signupModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="formPanel" id="body-alert-err-is-account">
+            <div class="formTitle">
+                <div class="text-title text-center">Thông báo</div>
+                <button data-dismiss="modal" class="close"><i class="fas fa-times-circle"></i></button>
+            </div>
+            <div class="formContent">
+                <p id="errorText" class="text-center"></p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End modalSignup -->
+    </body>
+
+<script src='https://static-xx.vuihoc.vn/assets/lib/MathJax-2.7.5/MathJax.js?config=TeX-MML-AM_CHTML' async></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}
+});
+</script>
+<!--<script src="https://sdk.accountkit.com/en_US/sdk.js"></script>-->
+<script type="text/javascript">
+    const CONFIG = {
+        "API_VUIHOC_APP_JSON_CONFIG": {"0":"Content-Type: application\/json","1":"Accept: application\/json","2":"vuihoc-code: dHRfc2h6X3NlY3JldF9hY2Nlc3NfdmhhcHA="},
+        "VUIHOC_API_URI": "https://api.vuihoc.vn",
+
+        "VUIHOC_API_TUTOR_URL": "https://tutor-api.vuihoc.vn/api",
+        "VUIHOC_API_LIVECLASS_URL": "https://duo-api.vuihoc.vn/api-live-class",
+        "CDN_URL_MISSION": "https://xcdn-cf.vuihoc.vn/pixel/2022-01-18/06-56-07/vhpixel.min.js",
+        "DOMAIN_SURVEY_API": "https://survey-api-user.vuihoc.vn",
+        "DOMAIN_VH_FACE_API": "https://face-api.vuihoc.vn",
+        "DOMAIN_CHAT_SERVICE": "https://chatbot-service.vuihoc.vn",
+        "WHITE_LIST_CHAT": "372022,50333,880117",
+        "DOMAIN_VH_PHONIC_API": "https://phonic-api.vuihoc.vn",
+        "KEY_VH_PHONIC_API": "5b62ef4f-87d9-4928-865a-8d4c70e0bbf9",
+        "DOMAIN_API_DUO": "https://api.vuihoc.vn/api/duo",
+        "DOMAIN_STUDY_API": "https://study-api.vuihoc.vn",
+        "UPLOAD_USER_RECORD_ENABLED": "1",
+        "API_VUIHOC_API_URI" :  " https://api.vuihoc.vn/api " ,
+        "KEY_TOKEN": "q|^ASR1s,j54",
+        "HELLOMATH_APP_JSON_CONFIG": ["Authorization: Bearer 3900721fde08f3f01eb450697e0a681b1a52264de0de3ed10ac0001016100601"],
+        "CRM_API_BASE_URL": "https://crm-api.vuihoc.vn",
+        "CRM_VUIHOC_API_URI": "https://crm-api.vuihoc.vn/api/",
+        "CRM_VUIHOC_ACTIVE_CODE_URI": "https://acapi.vuihoc.vn",
+    };
+</script>
+<script type="text/javascript" src="https://static-xx.vuihoc.vn/build/vuihoc.min.js?v=11.58"></script>
+
+<!-- script smart app banner -->
+<script>
+    const DOMAIN_VUIHOC_API_URI = 'https://api.vuihoc.vn';
+    const DOMAIN_PAS = 'https://pas-api.vuihoc.vn';
+    const ASSET_CDN = 'https://static-xx.vuihoc.vn';
+    $(document).ready(function(){
+		$('#smb-close').click(function(){
+            $('#smartabanner').hide();
+            $('#navbar_vue').css("margin-top", "0px");
+		});
+	});
+    initChatBot({userId:  0})
+</script>
+<script src="https://static-xx.vuihoc.vn/theme/vuihoc/vue_app/pas_course_advice.vue.js?v=11.58" type="text/javascript" charset="utf-8"></script><script src="https://static-xx.vuihoc.vn/theme/vuihoc/vue_app/table_of_contents.js?v=11.58" type="text/javascript" charset="utf-8"></script><script src="https://static-xx.vuihoc.vn/theme/vuihoc/vue_app/banner_show_image.js?v=11.58" type="text/javascript" charset="utf-8"></script><script src="https://static-xx.vuihoc.vn/theme/vuihoc/vue_app/blog_rating.js?v=11.58" type="text/javascript" charset="utf-8"></script><script src="https://static-xx.vuihoc.vn/theme/vuihoc/vue_app/duo/notificationDuo.js?v=11.58" type="text/javascript" charset="utf-8"></script><script src="https://static-xx.vuihoc.vn/theme/vuihoc/vue_app/emergency-notification.js?v=11.58" type="text/javascript" charset="utf-8"></script><link rel="stylesheet" type="text/css" href="https://static-xx.vuihoc.vn/theme/vuihoc/duo/notificationDuo.css?v=11.58"><link rel="stylesheet" type="text/css" href="https://static-xx.vuihoc.vn/theme/vuihoc/duo/footer.css?v=11.58"><link rel="stylesheet" type="text/css" href="https://static-xx.vuihoc.vn/theme/vuihoc/duo/stack.css?v=11.58"><link rel="stylesheet" type="text/css" href="https://static-xx.vuihoc.vn/theme/vuihoc/emergency-notification.css?v=11.58"><link rel="stylesheet" type="text/css" href="https://static-xx.vuihoc.vn/theme/vuihoc/v2/reponsive_reset_password.css?v=11.58"><script type="text/javascript" charset="utf-8">    TableOfContent.userId = 0;
+    TableOfContent.is_login = 0;</script><script type="text/javascript" charset="utf-8">ratingVue.news_id = 4339;ratingVue.init();</script><script type="text/javascript" charset="utf-8">notificationDuo.userId = 0</script>
+    <!-- <php if (\lib\helper\OtherHelper::isMobile() || \lib\helper\OtherHelper::isTablet()) : ?> -->
+            <div id="fb-root"></div>
+        <script>
+            window.fbAsyncInit = function() {
+                FB.init({
+                    appId            : '499437356800411',
+                    autoLogAppEvents : true,
+                    xfbml            : true,
+                    version          : 'v3.2',
+                    hideDialog       : true,
+                });
+            };
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "https://connect.facebook.net/vi_VN/sdk/xfbml.customerchat.js";
+                fjs.parentNode.insertBefore(js, fjs);
+            }(document, 'script', 'facebook-jssdk'));
+            </script>
+
+        <div id ="fb-customerchat" class="fb-customerchat" page_id=686327261782234 greeting_dialog_display=hide></div>
+    
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5QTK3K2');</script>
+<!-- End Google Tag Manager -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5QTK3K2"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-133956209-1"></script>
+
+<!-- Add SDKs for Firebase products that you want to use -->
+<script src="https://www.gstatic.com/firebasejs/8.4.2/firebase-analytics.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sqids/0.3.0/sqids.min.js"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'UA-133956209-1');
+    </script>
+
+    <!-- Firebase Stream -->
+    <script>
+        firebase.analytics();
+        firebase.analytics().setUserProperties({
+            is_vip: 'false',
+            class_id: '0',
+            book_id: '1',
+            web_ver: '1'
+        });
+    </script>
+
+<!-- <div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = 'https://connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v3.2&appId=499437356800411&autoLogAppEvents=1';
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script> -->
+
+<a href="javascript:" id="return-to-top" onclick="returnToTop()"><i class="far fa-arrow-alt-circle-up"></i></a><style>
+    @media print {
+        .print-remove + div:not(#printSection) {
+            display: none !important;
+        }
+    }
+</style>
+<div class="print-remove"></div>
+</html>
